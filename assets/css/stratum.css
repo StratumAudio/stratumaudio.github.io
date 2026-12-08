@@ -227,3 +227,18 @@ table.ctl{width:100%;border-collapse:collapse;font-size:14px}
   .muted{color:#555!important}
   .rule{background:#ccc}
 }
+
+/* ---- ZENITH 32 page ---- */
+.ctl.kv tbody th{width:22%;white-space:normal}
+.ctl.kv td{line-height:1.55}
+.ticks{list-style:none;padding:0;margin:0;display:grid;gap:14px;max-width:52em}
+.ticks li{position:relative;padding-left:22px;color:var(--muted)}
+.ticks li b{color:var(--text)}
+.ticks li::before{content:"";position:absolute;left:0;top:.7em;width:10px;height:2px;background:var(--gold)}
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.gallery figure{margin:0;background:var(--raised);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.gallery img{width:100%;height:auto;border-bottom:1px solid var(--line)}
+.gallery figcaption{padding:14px 18px;font-size:14px;color:var(--muted)}
+.gallery figure:first-child{grid-column:1 / -1}
+@media (max-width:760px){.gallery{grid-template-columns:1fr}}
+.shot img,.gallery img{height:auto}
