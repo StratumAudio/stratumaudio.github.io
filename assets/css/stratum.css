@@ -242,3 +242,4 @@ table.ctl{width:100%;border-collapse:collapse;font-size:14px}
 .gallery figure:first-child{grid-column:1 / -1}
 @media (max-width:760px){.gallery{grid-template-columns:1fr}}
 .shot img,.gallery img{height:auto}
+.dlcount{margin-left:8px}

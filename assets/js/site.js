@@ -37,3 +37,27 @@
   });
 
 })();
+
+/* Download counter: sums the .bin downloads of every GitHub release whose tag starts with data-gh-downloads.
+   Hidden if GitHub can't be reached. Cached for 10 min per visitor. */
+(function(){
+  var els=document.querySelectorAll('[data-gh-downloads]'); if(!els.length) return;
+  var API='https://api.github.com/repos/StratumAudio/stratumaudio.github.io/releases?per_page=100';
+  function render(rels){
+    els.forEach(function(el){
+      var pre=el.getAttribute('data-gh-downloads'), n=0;
+      rels.forEach(function(r){ if(r.tag_name && r.tag_name.indexOf(pre)===0 && !r.draft)
+        (r.assets||[]).forEach(function(a){ if(/\.bin$/i.test(a.name)) n+=a.download_count||0; }); });
+      if(!n) return;
+      el.innerHTML='<span class="en">&#8595; '+n.toLocaleString('en-CA')+' downloads</span>'+
+                   '<span class="fr">&#8595; '+n.toLocaleString('fr-CA')+' téléchargements</span>';
+      el.hidden=false;
+    });
+  }
+  try{ var c=JSON.parse(sessionStorage.getItem('gh-rel')||'null');
+       if(c && Date.now()-c.t<600000){ render(c.d); return; } }catch(e){}
+  fetch(API,{headers:{'Accept':'application/vnd.github+json'}}).then(function(r){ if(!r.ok) throw 0; return r.json(); })
+   .then(function(d){ var slim=d.map(function(r){return {tag_name:r.tag_name,draft:r.draft,assets:(r.assets||[]).map(function(a){return {name:a.name,download_count:a.download_count}})}});
+     try{ sessionStorage.setItem('gh-rel',JSON.stringify({t:Date.now(),d:slim})); }catch(e){}
+     render(slim); }).catch(function(){});
+})();
