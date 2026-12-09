@@ -258,3 +258,8 @@ table.ctl{width:100%;border-collapse:collapse;font-size:14px}
 .faq details[open] summary::after{content:"−"}
 .faq details p{margin:0;padding:0 20px 18px;color:var(--muted)}
 .faq details a{color:var(--gold)}
+
+/* ---- About ---- */
+.prose p{font-size:17px;line-height:1.7;color:var(--muted);margin:0 0 16px}
+.prose b,.prose em{color:var(--text)}
+.sig-line{margin-top:40px;font-size:12px;font-weight:700;letter-spacing:.3em;color:var(--gold)}
