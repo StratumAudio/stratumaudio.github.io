@@ -263,3 +263,14 @@ table.ctl{width:100%;border-collapse:collapse;font-size:14px}
 .prose p{font-size:17px;line-height:1.7;color:var(--muted);margin:0 0 16px}
 .prose b,.prose em{color:var(--text)}
 .sig-line{margin-top:40px;font-size:12px;font-weight:700;letter-spacing:.3em;color:var(--gold)}
+
+/* ---- STRATUM AUDIO logo is wider: hamburger menu up to 1180px ---- */
+.nav a{white-space:nowrap}
+@media (max-width:1180px){
+  .menu-btn{display:block}
+  .nav{display:none;position:absolute;top:68px;left:0;right:0;background:var(--black);flex-direction:column;align-items:flex-start;padding:18px 24px 24px;gap:16px;border-bottom:1px solid var(--line)}
+  .nav.open{display:flex}
+}
+@media (min-width:1181px){.nav{gap:18px}}
+.brand{flex-shrink:0}.brand img{height:28px}
+@media (min-width:1181px){.nav{gap:16px}.nav a{letter-spacing:.07em}}
