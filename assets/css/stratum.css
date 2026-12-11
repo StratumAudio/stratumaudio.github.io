@@ -274,3 +274,17 @@ table.ctl{width:100%;border-collapse:collapse;font-size:14px}
 @media (min-width:1181px){.nav{gap:18px}}
 .brand{flex-shrink:0}.brand img{height:28px}
 @media (min-width:1181px){.nav{gap:16px}.nav a{letter-spacing:.07em}}
+
+/* ---- ZENITH GP5: two stations + editor (2026-12-11) ---- */
+.subnav{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 34px}
+.subnav a{border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);text-decoration:none}
+.subnav a:hover{color:var(--gold);border-color:var(--divider)}
+.subnav a[aria-current="page"]{color:var(--black);background:var(--gold);border-color:var(--gold)}
+.stations{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.card .art.promo{aspect-ratio:1/1}
+.card .art.promo img{object-fit:cover}
+.shot.promo{max-width:520px;justify-self:center}
+p.models{font-weight:700;letter-spacing:.06em;font-size:14px;color:var(--text);line-height:1.9}
+@media (max-width:760px){.stations{grid-template-columns:1fr}}
+.ticks + p{margin-top:24px}
+@media (max-width:440px){.brand img{height:20px}.site-head .wrap{gap:12px}}

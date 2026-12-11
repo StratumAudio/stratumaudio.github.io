@@ -6,16 +6,16 @@
 <title>ZENITH GP5 · STRATUM AUDIO</title>
 <meta name="title-en" content="ZENITH GP5 · STRATUM AUDIO">
 <meta name="title-fr" content="ZENITH GP5 · STRATUM AUDIO">
-<meta name="description" content="Custom firmware for the Valeton GP-5: USB interface, drop tune, Acoustic Station, web flasher and IR loader.">
+<meta name="description" content="Custom firmware for the Valeton GP-5, in two versions: ACOUSTIC STATION and ELECTRIC STATION. Install, update and edit with the ZENITH GP-5 EDITOR.">
 <meta property="og:title" content="ZENITH GP5 · STRATUM AUDIO">
-<meta property="og:description" content="Custom firmware for the Valeton GP-5: USB interface, drop tune, Acoustic Station, web flasher and IR loader.">
+<meta property="og:description" content="Custom firmware for the Valeton GP-5, in two versions: ACOUSTIC STATION and ELECTRIC STATION. Install, update and edit with the ZENITH GP-5 EDITOR.">
 <meta property="og:image" content="https://stratumaudio.github.io/assets/img/icon-512.png">
 <meta name="theme-color" content="#080808">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
 <link rel="icon" type="image/svg+xml" href="assets/img/stratum-mark.svg">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/DejaVuSans-Bold.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/stratum.css?v=2.0">
+<link rel="stylesheet" href="assets/css/stratum.css?v=2.1">
 <script>try{var l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('stratum-lang');if(l==='fr')document.documentElement.setAttribute('data-lang','fr')}catch(e){}</script>
 </head>
 <body>
@@ -32,112 +32,122 @@
   </div>
 </header>
 <main>
-
 <section class="page-hero dark">
-  <div class="wrap split">
-    <div>
-      <p class="label">ZENITH GP5 · Valeton GP-5</p>
-      <h1 class="en">Your GP-5, re-voiced.</h1><h1 class="fr">Votre GP-5, revoicée.</h1>
-      <p class="en lead">ZENITH GP5 is custom firmware for the Valeton GP-5. One firmware, three modes picked in the pedal's MENU: a clean USB audio interface, an interface with drop tune, drive and boost in front of your guitar software, and the ZENITH Acoustic Station playing on its own.</p><p class="fr lead">ZENITH GP5 est un micrologiciel personnalisé pour la Valeton GP-5. Un seul micrologiciel, trois modes choisis dans le MENU de la pédale : une interface audio USB propre, une interface avec accordage abaissé, overdrive et boost devant votre logiciel de guitare, et la station acoustique ZENITH qui joue toute seule.</p>
-      <span class="status ok"><span class="en">Version 0.3.8</span><span class="fr">Version 0.3.8</span></span>
-      <span class="status dlcount" data-gh-downloads="zenith-gp5-v" hidden></span>
-      <div class="btns">
-        <a class="btn primary" href="https://github.com/StratumAudio/stratumaudio.github.io/releases/download/zenith-gp5-v0.3.8/GP-5_ZENITH-GP5_0.3.8.bin"><span class="en">Download 0.3.8 (.bin)</span><span class="fr">Télécharger 0.3.8 (.bin)</span></a>
-        <a class="btn" href="#flash"><span class="en">How to flash</span><span class="fr">Comment l’installer</span></a>
-        <a class="btn" href="ir-loader/">IR LOADER</a>
-        <a class="btn" href="docs/zenith-gp5-guide.html"><span class="en">User guide</span><span class="fr">Guide d’utilisation</span></a>
-        <a class="btn" href="faq.html">FAQ</a>
+  <div class="wrap">
+    <nav class="subnav" aria-label="ZENITH GP5"><a href="zenith-gp5.html" aria-current="page"><span class="en">Overview</span><span class="fr">Aperçu</span></a><a href="zenith-gp5-acoustic.html"><span class="en">Acoustic Station</span><span class="fr">Station acoustique</span></a><a href="zenith-gp5-electric.html"><span class="en">Electric Station</span><span class="fr">Station électrique</span></a><a href="zenith-gp5.html#editor"><span class="en">Editor</span><span class="fr">Éditeur</span></a></nav>
+    <div class="split">
+      <div>
+        <p class="label">ZENITH GP5 · Valeton GP-5</p>
+        <h1 class="en">Your GP-5, re-voiced.</h1><h1 class="fr">Votre GP-5, revoicée.</h1>
+        <p class="en lead">ZENITH GP5 is custom firmware for the Valeton GP-5, in two separate versions: the <b>ACOUSTIC STATION</b> for acoustic guitars with a piezo pickup, and the <b>ELECTRIC STATION</b> with amps, drives, cabinets and effects for electric guitar. Both are also a clean USB audio interface. You install, update and edit either one with the <b>ZENITH GP-5 EDITOR</b>, right in your browser.</p><p class="fr lead">ZENITH GP5 est un micrologiciel personnalisé pour la Valeton GP-5, en deux versions séparées : la <b>STATION ACOUSTIQUE</b> pour guitares acoustiques avec capteur piézo, et la <b>STATION ÉLECTRIQUE</b> avec amplis, overdrives, cabinets et effets pour guitare électrique. Les deux sont aussi une interface audio USB propre. Vous installez, mettez à jour et réglez l’une ou l’autre avec l’<b>ÉDITEUR ZENITH GP-5</b>, directement dans votre navigateur.</p>
+        <span class="status ok">ACOUSTIC 0.3.13 · ELECTRIC 0.5.1 · <span class="en">EDITOR</span><span class="fr">ÉDITEUR</span> 1.6.2</span>
+        <div class="btns">
+          <a class="btn primary" href="editor/"><span class="en">Open the ZENITH GP-5 EDITOR</span><span class="fr">Ouvrir l’ÉDITEUR ZENITH GP-5</span></a>
+          <a class="btn" href="#install"><span class="en">How to install</span><span class="fr">Comment l’installer</span></a>
+          <a class="btn" href="faq.html">FAQ</a>
+        </div>
       </div>
+      <div class="shot screens"><img src="assets/img/gp5-acoustic.png" alt="ACOUSTIC STATION home screen"><img src="assets/img/gp5-electric.png" alt="ELECTRIC STATION home screen"></div>
     </div>
-    <div class="shot screens"><img src="assets/img/gp5-acoustic.png" alt="ACOUSTIC home screen"><img src="assets/img/gp5-intpre.png" alt="INT + PRE home screen"></div>
   </div>
 </section>
 
 <section>
   <div class="wrap">
-    <p class="label"><span class="en">Three modes</span><span class="fr">Trois modes</span></p>
-    <h2 class="en">One pedal, picked in the MENU.</h2><h2 class="fr">Une pédale, choisie dans le MENU.</h2>
+    <p class="label"><span class="en">Pick your station</span><span class="fr">Choisissez votre station</span></p>
+    <h2 class="en">Two firmwares, one pedal at a time.</h2><h2 class="fr">Deux micrologiciels, un à la fois dans la pédale.</h2>
     <hr class="rule">
-    <div class="grid3 modes">
-      <div class="feature"><span class="led white"></span><h3>INTERFACE</h3><p class="en">The dry guitar goes to USB and the computer's return comes out the outputs, with no dry mix by default. For guitar software on computers and tablets. Built-in tuner on the foot switch.</p><p class="fr">La guitare sans effet va au USB et le retour de l’ordinateur sort aux sorties, sans mélange direct par défaut. Pour les logiciels de guitare sur ordinateur et tablette. Accordeur intégré au commutateur.</p></div>
-      <div class="feature"><span class="led green"></span><h3>INT + PRE</h3><p class="en">The pedal processes the guitar first (tuner, drop tune -1 to -5 st, drive, boost) and sends that to USB; your software's return comes out the outputs.</p><p class="fr">La pédale traite d’abord la guitare (accordeur, accordage abaissé de -1 à -5 demi-tons, overdrive, boost) et envoie ce son au USB; le retour de votre logiciel sort aux sorties.</p></div>
-      <div class="feature"><span class="led amber"></span><h3>ACOUSTIC</h3><p class="en">The pedal on its own: the ZENITH Acoustic Station for acoustic guitar pickups, with drop tune, EQ, compressor, body IR, chorus, reverb and boost. About 5.3 ms of latency.</p><p class="fr">La pédale toute seule : la station acoustique ZENITH pour capteurs de guitare acoustique, avec accordage abaissé, égaliseur, compresseur, IR de caisse, chorus, réverbération et boost. Environ 5,3 ms de latence.</p></div>
+    <div class="stations">
+      <a class="card" href="zenith-gp5-acoustic.html">
+        <div class="art promo"><img src="assets/img/zenith-gp5-acoustic-promo.jpg" alt="ZENITH GP5 ACOUSTIC STATION"></div>
+        <div class="body"><span class="status ok"><span class="en">Available</span><span class="fr">Disponible</span> · 0.3.13</span>
+          <h3>ZENITH GP5 ACOUSTIC STATION</h3>
+          <p class="en">A real acoustic sound from your piezo pickup: drop tune, EQ, compressor, LEARN, body IRs, chorus, delay, reverb and boost.</p><p class="fr">Un vrai son acoustique à partir de votre capteur piézo : accordage abaissé, égaliseur, compresseur, LEARN, IR de caisse, chorus, délai, réverbération et boost.</p>
+          <span class="more"><span class="en">Acoustic Station →</span><span class="fr">Station acoustique →</span></span></div></a>
+      <a class="card" href="zenith-gp5-electric.html">
+        <div class="art promo"><img src="assets/img/zenith-gp5-electric-promo.jpg" alt="ZENITH GP5 ELECTRIC STATION"></div>
+        <div class="body"><span class="status ok"><span class="en">Available</span><span class="fr">Disponible</span> · 0.5.1</span>
+          <h3>ZENITH GP5 ELECTRIC STATION</h3>
+          <p class="en">Amps, drives and effects in a mini pedal: 10 amps, 12 drives, 21 cabinets plus your own, 10 modulations, 7 delays, 6 reverbs.</p><p class="fr">Amplis, overdrives et effets dans une mini pédale : 10 amplis, 12 overdrives, 21 cabinets plus les vôtres, 10 modulations, 7 délais, 6 réverbérations.</p>
+          <span class="more"><span class="en">Electric Station →</span><span class="fr">Station électrique →</span></span></div></a>
     </div>
-  </div>
-</section>
-
-<section class="dark">
-  <div class="wrap">
-    <p class="label"><span class="en">Acoustic Station</span><span class="fr">Station acoustique</span></p>
-    <h2 class="en">A real acoustic sound from a pickup.</h2><h2 class="fr">Un vrai son acoustique à partir d’un capteur.</h2>
-    <hr class="rule">
-    <div class="chain"><span class="on">DROP</span><i>›</i><span class="on">EQ</span><i>›</i><span class="on">COMP</span><i>›</i><span>NOTCHES</span><i>›</i><span class="on">BODY IR</span><i>›</i><span>CHORUS</span><i>›</i><span>REVERB</span><i>›</i><span>BOOST</span></div>
     <br>
-    <div class="features"><div class="feature"><h3 class="en">Body IRs</h3><h3 class="fr">IR de caisse</h3><p class="en">Classic DR, J45, J200C and Parlor A built in, plus 3 USER slots you load from your computer with the IR LOADER. IR mix from 0 to 100 %.</p><p class="fr">Classic DR, J45, J200C et Parlor A intégrées, plus 3 emplacements USER que vous chargez depuis votre ordinateur avec l’IR LOADER. Mélange d’IR de 0 à 100 %.</p></div><div class="feature"><h3 class="en">LEARN</h3><h3 class="fr">LEARN</h3><p class="en">Play normally for about 35 s. LEARN sets the low and high cut, boom, quack, air, up to 5 ringing resonances and the compressor for your guitar. Click to keep, hold to undo.</p><p class="fr">Jouez normalement pendant environ 35 s. LEARN règle les coupe-bas et coupe-haut, le boom, le quack, l’air, jusqu’à 5 résonances et le compresseur pour votre guitare. Cliquez pour garder, maintenez pour annuler.</p></div><div class="feature"><h3 class="en">QUICK edits</h3><h3 class="fr">Réglages QUICK</h3><p class="en">Turn PARA from the home screen: EQ depth, comp, IR mix, chorus speed and depth, reverb mix. Every value is shown with its unit.</p><p class="fr">Tournez PARA depuis l’écran d’accueil : profondeur d’EQ, compresseur, mélange d’IR, vitesse et profondeur du chorus, mélange de réverbération. Chaque valeur s’affiche avec son unité.</p></div><div class="feature"><h3 class="en">5 slots and the foot switch</h3><h3 class="fr">5 mémoires et le commutateur</h3><p class="en">Save 5 slots. Tap the foot switch for the drop, one effect, or A/B between two slots; hold it for the tuner.</p><p class="fr">Sauvegardez 5 mémoires. Touchez le commutateur pour l’accordage abaissé, un effet, ou A/B entre deux mémoires; maintenez-le pour l’accordeur.</p></div><div class="feature"><h3 class="en">Drop tune</h3><h3 class="fr">Accordage abaissé</h3><p class="en">Frost's pitch shifter, written for the GP-5, timed for 48 kHz: -1 to -5 semitones in every mode. The LED turns light blue while it is on.</p><p class="fr">Le transpositeur Frost, écrit pour la GP-5, ajusté à 48 kHz : de -1 à -5 demi-tons dans tous les modes. Le témoin devient bleu pâle quand il est actif.</p></div><div class="feature"><h3 class="en">Tuner your way</h3><h3 class="fr">Un accordeur à votre goût</h3><p class="en">Pedal, LED bars, LED arc or LED combo looks, with Spectrum, Direction, Amber or black-and-white tints. A4 from 430 to 450 Hz.</p><p class="fr">Styles Pédale, barres DEL, arc DEL ou combo DEL, avec teintes Spectre, Direction, Ambre ou noir et blanc. La4 de 430 à 450 Hz.</p></div></div>
+    <div class="grid3 modes">
+      <div class="feature"><span class="led white"></span><h3>INTERFACE</h3><p class="en">In both firmwares: the dry guitar goes to USB and the computer's return comes out the outputs. For guitar software on computers and tablets. Tuner on the foot switch.</p><p class="fr">Dans les deux micrologiciels : la guitare sans effet va au USB et le retour de l’ordinateur sort aux sorties. Pour les logiciels de guitare sur ordinateur et tablette. Accordeur au commutateur.</p></div>
+      <div class="feature"><span class="led green"></span><h3>INT + PRE</h3><p class="en">In both firmwares: the pedal processes the guitar first (tuner, drop tune -1 to -5 st, drive, boost) and sends that to USB.</p><p class="fr">Dans les deux micrologiciels : la pédale traite d’abord la guitare (accordeur, accordage abaissé de -1 à -5 demi-tons, overdrive, boost) et envoie ce son au USB.</p></div>
+      <div class="feature"><span class="led amber"></span><h3><span class="en">THE STATION</span><span class="fr">LA STATION</span></h3><p class="en">The pedal on its own: the ACOUSTIC STATION or the ELECTRIC STATION, depending on the firmware you installed.</p><p class="fr">La pédale toute seule : la STATION ACOUSTIQUE ou la STATION ÉLECTRIQUE, selon le micrologiciel installé.</p></div>
+    </div>
   </div>
 </section>
 
-<section>
+<section class="dark" id="editor">
   <div class="wrap">
-    <p class="label"><span class="en">Controls</span><span class="fr">Commandes</span></p>
-    <h2 class="en">Everything from the pedal.</h2><h2 class="fr">Tout depuis la pédale.</h2>
+    <p class="label">ZENITH GP-5 EDITOR</p>
+    <h2 class="en">Everything in one page, in your browser.</h2><h2 class="fr">Tout sur une page, dans votre navigateur.</h2>
     <hr class="rule">
-    <div class="table-wrap"><table class="ctl">
-      <thead><tr><th></th><th>INTERFACE</th><th>INT + PRE</th><th>ACOUSTIC</th></tr></thead>
-      <tbody>
-        <tr><th><span class="en">Foot switch</span><span class="fr">Commutateur</span></th><td><span class="en">press: tuner</span><span class="fr">appui : accordeur</span></td><td><span class="en">tap: drop on / off; hold 1 s: tuner</span><span class="fr">touche : accordage abaissé on / off; 1 s : accordeur</span></td><td><span class="en">tap: drop, one effect or A/B slots; hold 1 s: tuner</span><span class="fr">touche : accordage, un effet ou A/B; 1 s : accordeur</span></td></tr>
-        <tr><th><span class="en">PARA turn / click</span><span class="fr">PARA tourner / cliquer</span></th><td>QUICK : Output, Dry mix</td><td>QUICK : Drop, Drive, Tone, Drive level, Boost level, Output</td><td>QUICK : EQ depth, Comp, IR mix, Chorus speed, Chorus depth, Reverb mix</td></tr>
-        <tr><th><span class="en">PARA hold</span><span class="fr">PARA maintenir</span></th><td colspan="3">MENU</td></tr>
-        <tr><th><span class="en">Volume knob</span><span class="fr">Bouton de volume</span></th><td colspan="3"><span class="en">output level (USB unchanged)</span><span class="fr">niveau de sortie (USB inchangé)</span></td></tr>
-      </tbody></table></div>
-    <dl class="specs"><div><dt><span class="en">USB audio</span><span class="fr">Audio USB</span></dt><dd><span class="en">48 kHz · 16-bit · 2 in / 2 out · no driver</span><span class="fr">48 kHz · 16 bits · 2 entrées / 2 sorties · sans pilote</span></dd></div><div><dt><span class="en">Pedal</span><span class="fr">Pédale</span></dt><dd><span class="en">Valeton GP-5</span><span class="fr">Valeton GP-5</span></dd></div><div><dt><span class="en">Version</span><span class="fr">Version</span></dt><dd><span class="en">0.3.8</span><span class="fr">0.3.8</span></dd></div></dl>
+    <div class="split top">
+      <div>
+        <p class="en">The ZENITH GP-5 EDITOR replaces the IR LOADER. It reads the pedal when you connect and shows its whole chain, for either station. Every change goes to the pedal at once, and what you change on the pedal shows in the editor too.</p><p class="fr">L’ÉDITEUR ZENITH GP-5 remplace l’IR LOADER. Il lit la pédale quand vous la branchez et affiche toute sa chaîne, pour l’une ou l’autre station. Chaque changement va à la pédale immédiatement, et ce que vous changez sur la pédale s’affiche aussi dans l’éditeur.</p>
+        <ul class="ticks">
+          <li><span class="en"><b>Install and update</b> both firmwares (Update firmware), or go back to Valeton's.</span><span class="fr"><b>Installer et mettre à jour</b> les deux micrologiciels (Update firmware), ou revenir à celui de Valeton.</span></li>
+          <li><span class="en"><b>The pedal, live</b>: its screen, VOL, PARA, foot switch and light, drawn on the page. Click them as on the real pedal.</span><span class="fr"><b>La pédale, en direct</b> : son écran, VOL, PARA, le commutateur et le témoin, dessinés sur la page. Cliquez dessus comme sur la vraie pédale.</span></li>
+          <li><span class="en"><b>Every block and model</b> with real knobs (0 to 10, Hz, ms, dB) and a description of each sound.</span><span class="fr"><b>Chaque bloc et modèle</b> avec de vrais boutons (0 à 10, Hz, ms, dB) et une description de chaque son.</span></li>
+          <li><span class="en"><b>Two looks</b>, one click away: <b>Stompbox</b> draws each amp, cabinet and pedal after the real thing; <b>Studio</b> is clean and simple.</span><span class="fr"><b>Deux apparences</b>, à un clic : <b>Stompbox</b> dessine chaque ampli, cabinet et pédale d’après le vrai; <b>Studio</b> est sobre et simple.</span></li>
+          <li><span class="en"><b>Your own IRs</b>: 9 USER cabinets (ELECTRIC) or 9 USER bodies (ACOUSTIC). Drop any WAV; it is converted and level-matched.</span><span class="fr"><b>Vos propres IR</b> : 9 cabinets USER (ÉLECTRIQUE) ou 9 caisses USER (ACOUSTIQUE). Déposez n’importe quel WAV; il est converti et ajusté en volume.</span></li>
+          <li><span class="en"><b>10 sounds</b> to name, copy, swap, compare, export and import; a full backup of the pedal in one file.</span><span class="fr"><b>10 sons</b> à nommer, copier, échanger, comparer, exporter et importer; une sauvegarde complète de la pédale en un fichier.</span></li>
+          <li><span class="en"><b>Levels</b> (in, out, gate or compressor), tips for beginners, LEARN for the Acoustic Station, and a report to send us if something goes wrong.</span><span class="fr"><b>Niveaux</b> (entrée, sortie, noise gate ou compresseur), conseils pour débuter, LEARN pour la station acoustique, et un rapport à nous envoyer en cas de problème.</span></li>
+        </ul>
+        <p class="en muted small">Chrome or Edge on a computer (Web MIDI). Safari, Firefox, iPad and phones can't talk to the pedal. Nothing to install: it is one web page that also works offline once saved.</p><p class="fr muted small">Chrome ou Edge sur un ordinateur (Web MIDI). Safari, Firefox, iPad et téléphones ne peuvent pas communiquer avec la pédale. Rien à installer : c’est une seule page web, qui fonctionne aussi hors ligne une fois enregistrée.</p>
+        <div class="btns"><a class="btn primary" href="editor/"><span class="en">Open the editor</span><span class="fr">Ouvrir l’éditeur</span></a><a class="btn" href="editor/ZENITH-GP5_Editor_1.6.2.html" download><span class="en">Save it to my computer</span><span class="fr">L’enregistrer sur mon ordinateur</span></a></div>
+      </div>
+      <div class="shot"><img src="assets/img/editor-electric.jpg" alt="ZENITH GP-5 EDITOR with an ELECTRIC pedal, Stompbox look"></div>
+    </div>
   </div>
 </section>
 
-<section class="dark" id="flash">
+<section class="dark" id="install">
   <div class="wrap">
-    <p class="label"><span class="en">Install</span><span class="fr">Installation</span></p>
-    <h2 class="en">Flash it from your browser.</h2><h2 class="fr">Installez-le depuis votre navigateur.</h2>
+    <p class="label"><span class="en">Install and update</span><span class="fr">Installer et mettre à jour</span></p>
+    <h2 class="en">Install with the ZENITH GP-5 EDITOR.</h2><h2 class="fr">Installez avec l’ÉDITEUR ZENITH GP-5.</h2>
     <hr class="rule">
-    <div class="warn"><p class="en"><b>Back up first.</b> Installing ZENITH GP5 replaces Valeton's presets. You can go back to Valeton's firmware V1.0.6 any time with the same flasher.</p><p class="fr"><b>Faites une sauvegarde d’abord.</b> L’installation de ZENITH GP5 remplace les préréglages de Valeton. Vous pouvez revenir au micrologiciel V1.0.6 de Valeton en tout temps avec le même outil.</p></div>
+    <div class="warn"><p class="en"><b>Two separate firmwares.</b> ZENITH GP5 ACOUSTIC STATION and ZENITH GP5 ELECTRIC STATION are two different firmwares: your GP-5 runs one at a time. Both are built into the editor, and you can switch whenever you like. Each one keeps its own sounds and settings on the pedal.</p><p class="fr"><b>Deux micrologiciels séparés.</b> ZENITH GP5 ACOUSTIC STATION et ZENITH GP5 ELECTRIC STATION sont deux micrologiciels différents : votre GP-5 en fait tourner un à la fois. Les deux sont intégrés à l’éditeur, et vous pouvez changer quand vous voulez. Chacun garde ses propres sons et réglages dans la pédale.</p></div>
     <div class="split top">
       <div>
         <h3 class="en">Steps</h3><h3 class="fr">Étapes</h3>
-        <ol class="steps"><li><span class="en">Download <a href="https://github.com/StratumAudio/stratumaudio.github.io/releases/download/zenith-gp5-v0.3.8/GP-5_ZENITH-GP5_0.3.8.bin">GP-5_ZENITH-GP5_0.3.8.bin</a>.</span><span class="fr">Téléchargez <a href="https://github.com/StratumAudio/stratumaudio.github.io/releases/download/zenith-gp5-v0.3.8/GP-5_ZENITH-GP5_0.3.8.bin">GP-5_ZENITH-GP5_0.3.8.bin</a>.</span></li><li><span class="en">Plug the GP-5 into your computer with a USB cable.</span><span class="fr">Branchez la GP-5 à votre ordinateur avec un câble USB.</span></li><li><span class="en">Open the OpenGP5 web flasher in <b>Chrome or Edge</b> and click <b>Connect</b>.</span><span class="fr">Ouvrez l’outil d’installation web OpenGP5 dans <b>Chrome ou Edge</b> et cliquez sur <b>Connect</b>.</span></li><li><span class="en">Upload the .bin file and click <b>Flash</b>. Don't unplug the pedal until it's done.</span><span class="fr">Téléversez le fichier .bin et cliquez sur <b>Flash</b>. Ne débranchez pas la pédale avant la fin.</span></li><li><span class="en">The pedal restarts in ZENITH GP5. Hold PARA for the MENU.</span><span class="fr">La pédale redémarre sous ZENITH GP5. Maintenez PARA pour le MENU.</span></li></ol>
-        <div class="btns"><a class="btn primary" href="https://opengp5.github.io/flasher/" target="_blank" rel="noopener"><span class="en">Open the web flasher</span><span class="fr">Ouvrir l’outil d’installation</span></a>
-          <a class="btn" href="https://github.com/StratumAudio/stratumaudio.github.io/releases/tag/zenith-gp5-v0.3.8" target="_blank" rel="noopener"><span class="en">Release notes</span><span class="fr">Notes de version</span></a></div>
+        <ol class="steps">
+          <li><span class="en">Open the <b>ZENITH GP-5 EDITOR</b> in <b>Chrome or Edge</b> on a computer (Mac, Windows or Linux).</span><span class="fr">Ouvrez l’<b>ÉDITEUR ZENITH GP-5</b> dans <b>Chrome ou Edge</b> sur un ordinateur (Mac, Windows ou Linux).</span></li>
+          <li><span class="en">Plug the GP-5 in with a USB cable. It can run Valeton's firmware or any ZENITH GP5 version.</span><span class="fr">Branchez la GP-5 avec un câble USB. Elle peut avoir le micrologiciel de Valeton ou n’importe quelle version de ZENITH GP5.</span></li>
+          <li><span class="en">Click <b>Update firmware</b> and pick <b>ZENITH GP-5 ACOUSTIC</b> or <b>ZENITH GP-5 ELECTRIC</b>, then <b>Install</b>.</span><span class="fr">Cliquez sur <b>Update firmware</b> et choisissez <b>ZENITH GP-5 ACOUSTIC</b> ou <b>ZENITH GP-5 ELECTRIC</b>, puis <b>Install</b>.</span></li>
+          <li><span class="en">Wait about two minutes and keep the pedal plugged in. It restarts on its own.</span><span class="fr">Attendez environ deux minutes sans débrancher la pédale. Elle redémarre toute seule.</span></li>
+          <li><span class="en">Click <b>Connect</b>: the editor shows your pedal, live.</span><span class="fr">Cliquez sur <b>Connect</b> : l’éditeur affiche votre pédale, en direct.</span></li>
+        </ol>
+        <p class="en muted small">To update later, do the same: the newest versions are always built into the editor on this site. Back up first with <b>Back up pedal</b>.</p><p class="fr muted small">Pour une mise à jour plus tard, même chose : les versions les plus récentes sont toujours intégrées à l’éditeur sur ce site. Faites d’abord une sauvegarde avec <b>Back up pedal</b>.</p>
+        <div class="btns"><a class="btn primary" href="editor/"><span class="en">Open the ZENITH GP-5 EDITOR</span><span class="fr">Ouvrir l’ÉDITEUR ZENITH GP-5</span></a></div>
       </div>
-      <div class="feature">
-        <h3 class="en">If the flash stops at 0 %</h3><h3 class="fr">Si l’installation bloque à 0 %</h3>
-        <p class="en">Some GP-5 units have a fault in Valeton's DSP updater: every update, even Valeton's own, stops at the start of the DSP part. The fix is a one-time recovery through the J7 test pads with an FT232H adapter. OpenGP5 documents it step by step.</p><p class="fr">Certaines GP-5 ont un défaut dans le programme de mise à jour DSP de Valeton : toute mise à jour, même celle de Valeton, bloque au début de la partie DSP. La solution est une récupération unique par les points de test J7 avec un adaptateur FT232H. OpenGP5 la décrit étape par étape.</p>
-        <a href="https://github.com/OpenGP5/OpenGP5/blob/main/docs/platform/j7-recovery.md" target="_blank" rel="noopener"><span class="en">J7 recovery guide (OpenGP5) →</span><span class="fr">Guide de récupération J7 (OpenGP5) →</span></a>
+      <div>
+        <div class="feature"><h3 class="en">Back to Valeton</h3><h3 class="fr">Retour à Valeton</h3><p class="en">The first install replaces Valeton's presets. To go back, use <b>Update firmware &gt; A .bin of your own</b> in the editor with Valeton's firmware V1.0.6.</p><p class="fr">La première installation remplace les préréglages de Valeton. Pour revenir, utilisez <b>Update firmware &gt; A .bin of your own</b> dans l’éditeur avec le micrologiciel V1.0.6 de Valeton.</p></div>
+        <br>
+        <div class="feature"><h3 class="en">If the update stops at 0 %</h3><h3 class="fr">Si la mise à jour bloque à 0 %</h3><p class="en">Some GP-5 units have a fault in Valeton's DSP updater: every update, even Valeton's own, stops at the start of the DSP part. The fix is a one-time recovery through the J7 test pads with an FT232H adapter.</p><p class="fr">Certaines GP-5 ont un défaut dans le programme de mise à jour DSP de Valeton : toute mise à jour, même celle de Valeton, bloque au début de la partie DSP. La solution est une récupération unique par les points de test J7 avec un adaptateur FT232H.</p>
+        <a href="https://github.com/OpenGP5/OpenGP5/blob/main/docs/platform/j7-recovery.md" target="_blank" rel="noopener"><span class="en">J7 recovery guide (OpenGP5) →</span><span class="fr">Guide de récupération J7 (OpenGP5) →</span></a></div>
       </div>
     </div>
   </div>
 </section>
 
-<section id="ir-loader">
-  <div class="wrap split">
-    <div>
-      <p class="label">ZENITH GP5 IR LOADER</p>
-      <h2 class="en">Your own body IRs, in three clicks.</h2><h2 class="fr">Vos propres IR de caisse, en trois clics.</h2>
-      <p class="en">The IR LOADER runs right here in your browser. Drop any WAV (any sample rate or length, mono or stereo): it is converted to 48 kHz, 1024 samples, matched to the built-in bodies' loudness, and sent to USER 1, 2 or 3 on the pedal. No reboot.</p><p class="fr">L’IR LOADER fonctionne directement dans votre navigateur. Déposez n’importe quel WAV (toute fréquence ou longueur, mono ou stéréo) : il est converti à 48 kHz, 1024 échantillons, ajusté au volume des caisses intégrées et envoyé à USER 1, 2 ou 3 sur la pédale. Sans redémarrage.</p>
-      <ol class="steps"><li><span class="en">Plug the pedal in with USB and click <b>Connect</b>.</span><span class="fr">Branchez la pédale en USB et cliquez sur <b>Connect</b>.</span></li><li><span class="en">Drop a WAV and check its frequency response.</span><span class="fr">Déposez un WAV et vérifiez sa réponse en fréquence.</span></li><li><span class="en">Name it (10 characters), pick USER 1, 2 or 3, click <b>Send</b>.</span><span class="fr">Nommez-le (10 caractères), choisissez USER 1, 2 ou 3, cliquez sur <b>Send</b>.</span></li></ol>
-      <p class="en muted small">Chrome or Edge only (Web MIDI). Safari and Firefox can't talk to the pedal. Needs ZENITH GP5 0.3.6 or later.</p><p class="fr muted small">Chrome ou Edge seulement (Web MIDI). Safari et Firefox ne peuvent pas communiquer avec la pédale. Requiert ZENITH GP5 0.3.6 ou plus récent.</p>
-      <div class="btns"><a class="btn primary" href="ir-loader/"><span class="en">Open the IR LOADER</span><span class="fr">Ouvrir l’IR LOADER</span></a></div>
-    </div>
-    <div class="shot"><img src="assets/img/gp5-user-irs.png" alt="USER body IR screens"></div>
+<section>
+  <div class="wrap">
+    <p class="label"><span class="en">Specs</span><span class="fr">Caractéristiques</span></p>
+    <dl class="specs"><div><dt><span class="en">USB audio</span><span class="fr">Audio USB</span></dt><dd><span class="en">48 kHz · 16-bit · 2 in / 2 out · no driver</span><span class="fr">48 kHz · 16 bits · 2 entrées / 2 sorties · sans pilote</span></dd></div><div><dt><span class="en">Pedal</span><span class="fr">Pédale</span></dt><dd>Valeton GP-5</dd></div><div><dt><span class="en">Versions</span><span class="fr">Versions</span></dt><dd>ACOUSTIC 0.3.13 · ELECTRIC 0.5.1</dd></div></dl>
   </div>
 </section>
 
 <section class="dark">
   <div class="wrap">
     <p class="label"><span class="en">Credits</span><span class="fr">Crédits</span></p>
-    <p class="en muted small">Design &amp; development: Michel Villeneuve, STRATUM AUDIO, 2026. Built on <a href="https://github.com/OpenGP5/OpenGP5" target="_blank" rel="noopener">OpenGP5</a> (MIT). Drop tune: Frost pitch shifter (MIT). Fonts on the pedal: Atkinson Hyperlegible Next (SIL OFL 1.1).</p><p class="fr muted small">Conception et développement : Michel Villeneuve, STRATUM AUDIO, 2026. Basé sur <a href="https://github.com/OpenGP5/OpenGP5" target="_blank" rel="noopener">OpenGP5</a> (MIT). Accordage abaissé : transpositeur Frost (MIT). Polices de la pédale : Atkinson Hyperlegible Next (SIL OFL 1.1).</p>
-    <p class="en muted small">ZENITH GP5 is independent firmware, not made or supported by Valeton. Valeton and GP-5 are trademarks of their owner. You install it at your own risk.</p><p class="fr muted small">ZENITH GP5 est un micrologiciel indépendant, ni fabriqué ni pris en charge par Valeton. Valeton et GP-5 sont des marques de leur propriétaire. Vous l’installez à vos propres risques.</p>
+    <p class="en muted small">Design &amp; development: Michel Villeneuve, STRATUM AUDIO, 2026. Built on <a href="https://github.com/OpenGP5/OpenGP5" target="_blank" rel="noopener">OpenGP5</a> (MIT). Drop tune: Frost pitch shifter (MIT). Fonts on the pedal: Atkinson Hyperlegible Next (SIL OFL 1.1); in the editor: Inter (SIL OFL 1.1).</p><p class="fr muted small">Conception et développement : Michel Villeneuve, STRATUM AUDIO, 2026. Basé sur <a href="https://github.com/OpenGP5/OpenGP5" target="_blank" rel="noopener">OpenGP5</a> (MIT). Accordage abaissé : transpositeur Frost (MIT). Polices de la pédale : Atkinson Hyperlegible Next (SIL OFL 1.1); de l’éditeur : Inter (SIL OFL 1.1).</p>
+    <p class="en muted small">ZENITH GP5 is independent firmware, not made or supported by Valeton. Valeton and GP-5 are trademarks of their owner. Model names describe a sound and are not linked to any brand. You install it at your own risk.</p><p class="fr muted small">ZENITH GP5 est un micrologiciel indépendant, ni fabriqué ni pris en charge par Valeton. Valeton et GP-5 sont des marques de leur propriétaire. Les noms des modèles décrivent un son et ne sont liés à aucune marque. Vous l’installez à vos propres risques.</p>
   </div>
 </section>
-
 </main>
 <footer class="site-foot">
   <div class="wrap">
