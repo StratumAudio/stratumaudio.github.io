@@ -288,3 +288,12 @@ p.models{font-weight:700;letter-spacing:.06em;font-size:14px;color:var(--text);l
 @media (max-width:760px){.stations{grid-template-columns:1fr}}
 .ticks + p{margin-top:24px}
 @media (max-width:440px){.brand img{height:20px}.site-head .wrap{gap:12px}}
+/* Ko-fi (2026-12-14) */
+.site-foot .kofi-btn { display:inline-flex; align-items:center; }
+.kofi-support { padding:32px 0 48px; } .kofi-support iframe { max-width:620px; display:block; border-radius:8px; }
+.nav a.nav-kofi{color:#72a4f2!important;font-weight:700}
+.nav a.nav-kofi:hover{color:#9cc0f7!important}
+a.kofi-fallback{display:inline-block;padding:8px 16px;border-radius:8px;background:#72a4f2;color:#fff!important;font-weight:700;text-decoration:none}
+a.kofi-fallback.big{padding:12px 22px;font-size:17px}
+@media (min-width:1181px){.nav{gap:9px}.nav a{letter-spacing:.02em}.nav .social{gap:8px}}   /* room for SUPPORT US (Ko-fi) and EN / FR, both languages (checked with the site's font) */
+.site-foot .kofi-btn{order:9}

@@ -3,19 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ZENITH GP5 quick user guide · STRATUM AUDIO</title>
-<meta name="title-en" content="ZENITH GP5 quick user guide · STRATUM AUDIO">
-<meta name="title-fr" content="Guide rapide ZENITH GP5 · STRATUM AUDIO">
-<meta name="description" content="Quick user guide for ZENITH GP5, custom firmware for the Valeton GP-5.">
-<meta property="og:title" content="ZENITH GP5 quick user guide · STRATUM AUDIO">
-<meta property="og:description" content="Quick user guide for ZENITH GP5, custom firmware for the Valeton GP-5.">
+<title>ZENITH GP-5 user guide · STRATUM AUDIO</title>
+<meta name="title-en" content="ZENITH GP-5 user guide · STRATUM AUDIO">
+<meta name="title-fr" content="Guide d'utilisation ZENITH GP-5 · STRATUM AUDIO">
+<meta name="description" content="User guide for ZENITH GP-5 (ACOUSTIC and ELECTRIC stations) for the Valeton GP-5: install, controls, sounds, MIDI control, MIDI Captain STD10.">
+<meta property="og:title" content="ZENITH GP-5 user guide · STRATUM AUDIO">
+<meta property="og:description" content="User guide for ZENITH GP-5 (ACOUSTIC and ELECTRIC stations) for the Valeton GP-5: install, controls, sounds, MIDI control, MIDI Captain STD10.">
 <meta property="og:image" content="https://stratumaudio.github.io/assets/img/icon-512.png">
 <meta name="theme-color" content="#080808">
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/favicon-32.png">
 <link rel="icon" type="image/svg+xml" href="../assets/img/stratum-mark.svg">
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
 <link rel="preload" href="../assets/fonts/DejaVuSans-Bold.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/css/stratum.css?v=2.1">
+<link rel="stylesheet" href="../assets/css/stratum.css?v=2.2">
 <script>try{var l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('stratum-lang');if(l==='fr')document.documentElement.setAttribute('data-lang','fr')}catch(e){}</script>
 </head>
 <body>
@@ -23,7 +23,7 @@
   <div class="wrap">
     <a class="brand" href="../index.html" aria-label="STRATUM AUDIO"><img src="../assets/img/stratum-audio-logo.svg" alt="STRATUM AUDIO" width="318" height="30"></a>
     <button class="menu-btn" aria-expanded="false" aria-controls="nav">MENU</button>
-    <nav class="nav" id="nav" aria-label="Main"><a href="../index.html"><span class="en">Home</span><span class="fr">Accueil</span></a><a href="../zenith-gp5.html"><span class="en">ZENITH GP5</span><span class="fr">ZENITH GP5</span></a><a href="../zenith-32.html"><span class="en">ZENITH 32</span><span class="fr">ZENITH 32</span></a><a href="../zenith-macos.html"><span class="en">ZENITH macOS</span><span class="fr">ZENITH macOS</span></a><a href="../faq.html"><span class="en">FAQ</span><span class="fr">FAQ</span></a><a href="../about.html"><span class="en">About</span><span class="fr">À propos</span></a>
+    <nav class="nav" id="nav" aria-label="Main"><a href="../index.html"><span class="en">Home</span><span class="fr">Accueil</span></a><a href="../zenith-gp5.html"><span class="en">ZENITH GP5</span><span class="fr">ZENITH GP5</span></a><a href="../zenith-32.html"><span class="en">ZENITH 32</span><span class="fr">ZENITH 32</span></a><a href="../zenith-macos.html"><span class="en">ZENITH macOS</span><span class="fr">ZENITH macOS</span></a><a href="../faq.html"><span class="en">FAQ</span><span class="fr">FAQ</span></a><a href="../about.html"><span class="en">About</span><span class="fr">À propos</span></a><a class="nav-kofi" href="https://ko-fi.com/Q0Q22CFHDK" target="_blank" rel="noopener"><span class="en">Support us</span><span class="fr">Soutenir</span></a>
       <div class="social head-social"><a href="https://www.facebook.com/profile.php?id=61597492404420" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.7 4.53-4.7 1.31 0 2.69.24 2.69.24v2.97h-1.52c-1.49 0-1.96.93-1.96 1.89v2.26h3.33l-.53 3.49h-2.8V24C19.61 23.1 24 18.1 24 12.07z"/></svg></a><a href="https://github.com/StratumAudio" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57L9 21.07c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.08-.74.09-.73.09-.73 1.2.09 1.83 1.24 1.83 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.8 5.62-5.48 5.92.42.36.81 1.1.81 2.22l-.01 3.29c0 .31.2.69.82.57A12 12 0 0 0 12 .3"/></svg></a></div>
       <div class="lang" role="group" aria-label="Language / Langue">
         <button type="button" data-l="en" aria-pressed="true">EN</button><button type="button" data-l="fr" aria-pressed="false">FR</button>
@@ -35,349 +35,520 @@
 
 <section class="page-hero dark guide-hero">
   <div class="wrap">
-    <p class="label">ZENITH GP5 · <span class="en">Quick user guide</span><span class="fr">Guide rapide</span></p>
-    <h1 class="en">ZENITH GP5 quick user guide</h1><h1 class="fr">Guide rapide de ZENITH GP5</h1>
-    <p class="en lead">Custom firmware for the Valeton GP-5 · version 0.3.8</p><p class="fr lead">Micrologiciel personnalisé pour la Valeton GP-5 · version 0.3.8</p>
+    <p class="label">ZENITH GP-5 · <span class="en">User guide</span><span class="fr">Guide d'utilisation</span></p>
+    <h1 class="en">ZENITH GP-5 user guide</h1><h1 class="fr">Guide d'utilisation de ZENITH GP-5</h1>
+    <p class="en lead">ACOUSTIC STATION 0.3.15 · ELECTRIC STATION 0.5.4 · ZENITH GP-5 EDITOR 1.6.4</p><p class="fr lead">STATION ACOUSTIQUE 0.3.15 · STATION ÉLECTRIQUE 0.5.4 · ÉDITEUR ZENITH GP-5 1.6.4</p>
     <div class="btns noprint">
-      <a class="btn primary" href="ZENITH-GP5_User_Guide_0.3.8_EN.pdf" download><span class="en">Download PDF (English)</span><span class="fr">Télécharger le PDF (anglais)</span></a>
-      <a class="btn" href="ZENITH-GP5_User_Guide_0.3.8_FR.pdf" download><span class="en">Download PDF (French)</span><span class="fr">Télécharger le PDF (français)</span></a>
-      <a class="btn" href="../zenith-gp5.html">ZENITH GP5</a>
+      <a class="btn primary" href="../editor/"><span class="en">Open the editor</span><span class="fr">Ouvrir l'éditeur</span></a>
+      <a class="btn en" href="#midi">MIDI setup</a><a class="btn fr" href="#midi-fr">Configurer le MIDI</a>
+      <a class="btn" href="zenith-link-std10.html"><span class="en">STD10 / ZENITH LINK</span><span class="fr">STD10 / ZENITH LINK</span></a>
+      <a class="btn" href="../sounds.html">Sound Share</a>
+      <a class="btn en" href="ZENITH-GP5_User_Guide_1.6.4_EN.pdf" download>PDF (to print)</a><a class="btn fr" href="ZENITH-GP5_User_Guide_1.6.4_FR.pdf" download>PDF (à imprimer)</a>
+      <a class="btn kofi-btn-link" href="https://ko-fi.com/Q0Q22CFHDK" target="_blank" rel="noopener"><span class="en">Support us on Ko-fi</span><span class="fr">Nous soutenir sur Ko-fi</span></a>
     </div>
   </div>
 </section>
 <section class="guide">
   <div class="wrap">
-    <div class="en"><h3>1. Install</h3>
+<div class="en">
 <blockquote>
-<p><strong>Back up first.</strong> Installing ZENITH GP5 replaces Valeton's presets.</p>
+<p><strong>New to this? Start here.</strong> ZENITH GP-5 is free firmware (the software inside the pedal) by STRATUM AUDIO for the
+<strong>Valeton GP-5</strong>. It comes in two versions, called <strong>stations</strong>. Your pedal runs one at a time, and you can switch whenever you like:</p>
+<ul>
+<li><strong>ACOUSTIC STATION</strong> (0.3.15): for acoustic guitar with a pickup. Drop tune, EQ, compressor, body IRs, chorus, delay, reverb.</li>
+<li><strong>ELECTRIC STATION</strong> (0.5.4): a full electric guitar rig. Drop tune, gate, drives, amps, cabinets, modulation, delay, reverb.</li>
+</ul>
+<p>Everything (installing, updating, backing up, editing sounds) is done in the free <strong>ZENITH GP-5 EDITOR</strong>, a web page. Nothing needs to be installed on your computer.</p>
 </blockquote>
+
+<h3 id="contents">Contents</h3>
 <ol>
-<li>Download <code>GP-5_ZENITH-GP5_0.3.8.bin</code> from the <a href="https://github.com/StratumAudio/stratumaudio.github.io/releases">Releases</a> page.</li>
-<li>Plug the GP-5 into your computer with a USB cable.</li>
-<li>In <strong>Chrome or Edge</strong>, open the <a href="https://opengp5.github.io/flasher/">OpenGP5 web flasher</a> and click <strong>Connect</strong>.</li>
-<li>Upload the <code>.bin</code> file and click <strong>Flash</strong>. Don't unplug the pedal until it's done.</li>
-<li>The pedal restarts in ZENITH GP5.</li>
+<li><a href="#need">What you need</a></li>
+<li><a href="#install">Install or update ZENITH GP-5</a></li>
+<li><a href="#controls">The pedal's controls</a></li>
+<li><a href="#modes">The three modes</a></li>
+<li><a href="#sounds">Your sounds (10 slots)</a></li>
+<li><a href="#acoustic">ACOUSTIC STATION</a></li>
+<li><a href="#electric">ELECTRIC STATION</a></li>
+<li><a href="#tuner">Tuner</a></li>
+<li><a href="#editor">The editor</a></li>
+<li><a href="#midi">MIDI control: step by step</a></li>
+<li><a href="#std10">MIDI Captain STD10 (ZENITH LINK)</a></li>
+<li><a href="#help">Problems and help</a></li>
 </ol>
-<p><strong>Stuck at 0 %?</strong> Some GP-5 units have a fault in Valeton's DSP updater. See the
-<a href="https://github.com/OpenGP5/OpenGP5/blob/main/docs/platform/j7-recovery.md">J7 recovery guide (OpenGP5)</a>.
-<strong>Back to Valeton:</strong> flash Valeton's V1.0.6 with the same flasher.</p>
-<h3>2. The three modes</h3>
-<p>Pick the mode in <strong>MENU &gt; Mode</strong>. The LED shows which one is active.</p>
+
+<h3 id="need">1. What you need</h3>
+<ul>
+<li>A <strong>Valeton GP-5</strong>.</li>
+<li>A <strong>USB-C data cable</strong>. Many cheap cables only charge and carry no data. If the editor never finds your pedal, try another cable first.</li>
+<li>A <strong>computer</strong> (Windows, Mac, Linux or Chromebook) with <strong>Google Chrome or Microsoft Edge</strong>.
+Safari, Firefox, iPhones, iPads and Android phones <strong>can't</strong> talk to the pedal.</li>
+<li>Close <strong>Valeton's own app</strong> before you open the editor: only one program can talk to the pedal at a time.</li>
+</ul>
+
+<h3 id="install">2. Install or update ZENITH GP-5</h3>
+<ol>
+<li>Open the editor: <a href="../editor/">stratumaudio.github.io/editor</a> (in Chrome or Edge).</li>
+<li>Plug the GP-5 into the computer with the USB-C cable. Turn it on.</li>
+<li>Click <strong>Connect</strong> (top right). The browser asks to let the page use <strong>MIDI devices</strong>: click <strong>Allow</strong>.
+The editor uses MIDI to talk to the pedal; this is normal.</li>
+<li>If the pedal still runs Valeton's firmware, the editor says so: that's expected.</li>
+<li><strong>Back up first</strong> (left side, <strong>BACKUP &gt; Back up pedal</strong>) if ZENITH is already installed. It saves your sounds, settings and IRs in one file on your computer.</li>
+<li>Click <strong>Update firmware</strong> (top right), pick <strong>ELECTRIC</strong> or <strong>ACOUSTIC</strong>, then <strong>Install now</strong>.</li>
+<li>Wait about <strong>2 minutes</strong>. <strong>Don't unplug the pedal</strong> and don't close the page until the editor says it's done.
+The pedal restarts in ZENITH GP-5.</li>
+</ol>
+<p><strong>Switching station</strong> (ACOUSTIC ↔ ELECTRIC): same steps. Back up first. Each station keeps its own sounds, but the pedal's memory is small, so after a switch the other station's sounds may not be there any more. Your backup file has them.</p>
+<p><strong>The install stops at the audio chip?</strong> Some GP-5 units have a fault in Valeton's own updater (not caused by ZENITH GP-5). The editor explains what to do. See also the
+<a href="https://github.com/OpenGP5/OpenGP5/blob/main/docs/platform/j7-recovery.md">recovery guide (OpenGP5)</a>.</p>
+<p><strong>Back to Valeton's firmware</strong>, any time: in the editor, <strong>Update firmware &gt; A .bin of your own</strong>, with Valeton's firmware file (V1.0.6) from Valeton's site.</p>
+
+<h3 id="controls">3. The pedal's controls</h3>
 <table>
-<thead>
-<tr>
-<th>Mode</th>
-<th>LED</th>
-<th>What it does</th>
-</tr>
-</thead>
+<thead><tr><th>Control</th><th>What it does</th></tr></thead>
 <tbody>
-<tr>
-<td><strong>INTERFACE</strong></td>
-<td>white</td>
-<td>Dry guitar to USB; the computer's return comes out the outputs. For guitar software on a computer or tablet.</td>
-</tr>
-<tr>
-<td><strong>INT + PRE</strong></td>
-<td>green</td>
-<td>The pedal plays drop tune, drive and boost first and sends that sound to USB; the software's return comes out the outputs.</td>
-</tr>
-<tr>
-<td><strong>ACOUSTIC</strong></td>
-<td>light amber</td>
-<td>The pedal on its own: the ZENITH Acoustic Station (drop tune, EQ, comp, body IR, chorus, reverb, boost). Latency about 5.3 ms.</td>
-</tr>
+<tr><td><strong>PARA knob: turn</strong> (or click) on the home screen</td><td>Opens <strong>QUICK</strong>: the 6 settings you use most. Turn = choose one, click = adjust it, click again = done. Back home by itself after 4 s.</td></tr>
+<tr><td><strong>PARA knob: hold</strong></td><td>Opens the <strong>MENU</strong> (everything). Turn = choose, click = open or adjust. Hold = go back one step; hold on the MENU = home.</td></tr>
+<tr><td><strong>Foot switch: tap</strong></td><td>What you choose in <strong>MENU &gt; Foot switch</strong> (drop tune, one effect, A/B between two sounds, tap tempo...). INTERFACE mode: the tuner.</td></tr>
+<tr><td><strong>Foot switch: hold 1 s</strong></td><td>The <strong>tuner</strong>. Tap to leave it.</td></tr>
+<tr><td><strong>VOL knob</strong></td><td>Output level.</td></tr>
 </tbody>
 </table>
-<p>USB audio: 48 kHz, 16-bit, 2 in / 2 out, no driver needed. The pedal shows up as <strong>OpenGP5</strong>.
-<strong>DRY MIX</strong> is off by default: while the computer plays, you only hear its return.</p>
-<h3>3. Controls</h3>
+<p><strong>Saving:</strong> menu changes are saved by themselves about 2 seconds later, at a quiet moment. To keep a complete sound, save it in a slot (<a href="#sounds">section 5</a>).
+Changes made from the foot switch or from MIDI are never saved: your stored sound stays as it was.</p>
+
+<h3 id="modes">4. The three modes</h3>
+<p>Pick the mode in <strong>MENU &gt; Mode</strong>. The LED colour tells you which one is on.</p>
 <table>
-<thead>
-<tr>
-<th>Control</th>
-<th>INTERFACE</th>
-<th>INT + PRE</th>
-<th>ACOUSTIC</th>
-</tr>
-</thead>
+<thead><tr><th>Mode</th><th>LED</th><th>What it's for</th></tr></thead>
 <tbody>
-<tr>
-<td><strong>Foot switch</strong> tap</td>
-<td>tuner on / off</td>
-<td>drop tune on / off</td>
-<td>drop, one effect, or A/B between two slots (MENU &gt; Foot switch)</td>
-</tr>
-<tr>
-<td><strong>Foot switch</strong> hold 1 s</td>
-<td>—</td>
-<td>tuner</td>
-<td>tuner</td>
-</tr>
-<tr>
-<td><strong>PARA</strong> turn or click</td>
-<td>QUICK</td>
-<td>QUICK</td>
-<td>QUICK</td>
-</tr>
-<tr>
-<td><strong>PARA</strong> hold</td>
-<td>MENU</td>
-<td>MENU</td>
-<td>MENU</td>
-</tr>
-<tr>
-<td><strong>Volume</strong> knob</td>
-<td>output level (USB unchanged)</td>
-<td>output level</td>
-<td>output level</td>
-</tr>
+<tr><td><strong>ACOUSTIC</strong> or <strong>ELECTRIC</strong></td><td>light amber (ACOUSTIC) / electric blue (ELECTRIC)</td><td>The pedal on its own: the full station. This is the normal mode on stage.</td></tr>
+<tr><td><strong>INT + PRE</strong></td><td>green</td><td>A USB audio interface for guitar software on a computer, with a few effects in the pedal first (drop tune, boost; ELECTRIC: its DRIVE).</td></tr>
+<tr><td><strong>INTERFACE</strong></td><td>white</td><td>A plain USB audio interface: dry guitar to the computer, the computer's sound out of the outputs.</td></tr>
 </tbody>
 </table>
-<p>While the drop tune is on, the LED is <strong>light blue</strong>. The tuner mutes the outputs and USB.</p>
-<h3>4. QUICK edits</h3>
-<p>From the home screen, turn or click <strong>PARA</strong>:</p>
+<p>USB audio: 48 kHz, 2 in / 2 out, no driver. While the drop tune is on, the LED is light blue.</p>
+
+<h3 id="sounds">5. Your sounds (10 slots)</h3>
 <ul>
-<li><strong>Turn</strong> to choose a setting, <strong>click</strong> to adjust it, <strong>click</strong> again when done.</li>
-<li>Back to the home screen after 4 s.</li>
-<li>An effect that is off shows <strong>(OFF)</strong> in grey.</li>
+<li><strong>MENU &gt; Slots</strong>: click a slot to load it. <strong>Save to n</strong> stores the current sound there (it asks first).</li>
+<li>The home screen shows the slot's number, with <strong>*</strong> when you have changed something since loading it.</li>
+<li><strong>A/B</strong>: set <strong>MENU &gt; Foot switch</strong> to A/B and pick the two slots: each tap switches between them.</li>
+<li>In the editor, <strong>MY SOUNDS</strong> (left) saves, names, copies and swaps slots, and <strong>Export sound</strong> / <strong>Import sound</strong> share one sound as a file.</li><li><strong>Free sounds: ZENITH SOUND SHARE.</strong> In the editor, click <strong>Sound Share</strong> (top right). <strong>Starter packs</strong> has the STRATUM ELECTRIC Starter Pack (10 sounds): click <strong>1. Back up my pedal</strong>, then <strong>2. Install all 10</strong>. <strong>Browse sounds</strong> has the sounds players share: <strong>Try it</strong> plays one on your pedal without saving, <strong>Put in a slot</strong> keeps it. To share yours, make a free account in <strong>My account</strong> (a nickname and a private email). Also on the website: <a href="../sounds.html">ZENITH SOUND SHARE</a>.</li>
 </ul>
+
+<h3 id="acoustic">6. ACOUSTIC STATION</h3>
+<p>The chain: <strong>DROP › EQ › COMP › (learned notches) › BODY IR › CHORUS › DELAY › REVERB › BOOST › OUTPUT</strong></p>
 <table>
-<thead>
-<tr>
-<th>Mode</th>
-<th>QUICK settings</th>
-</tr>
-</thead>
+<thead><tr><th>Block</th><th>What it does</th></tr></thead>
 <tbody>
-<tr>
-<td>INTERFACE</td>
-<td>Output, Dry mix</td>
-</tr>
-<tr>
-<td>INT + PRE</td>
-<td>Drop (st), Drive, Tone, Drive level (dB), Boost level (dB), Output (dB)</td>
-</tr>
-<tr>
-<td>ACOUSTIC</td>
-<td>EQ depth (%), Comp (dB), IR mix (%), Chorus speed (Hz), Chorus depth, Reverb mix (%)</td>
-</tr>
+<tr><td><strong>DROP</strong></td><td>Plays your guitar 1 to 5 semitones lower, without retuning.</td></tr>
+<tr><td><strong>EQ</strong></td><td>Low cut, high cut, BOOM, QUACK (the piezo honk), AIR, a NOTCH for feedback, EQ DEPTH (how much of all this).</td></tr>
+<tr><td><strong>COMP</strong></td><td>Evens out soft and loud playing.</td></tr>
+<tr><td><strong>LEARN</strong></td><td>MENU &gt; Learn. Play normally for about 35 s (chords, single notes, soft and loud): the pedal fits the EQ and the compressor to <em>your</em> guitar and removes up to 5 ringing resonances. Turn to see the results; click keeps them, hold undoes them. Then save the slot.</td></tr>
+<tr><td><strong>BODY IR</strong></td><td>Gives a piezo pickup the sound of a real acoustic body: Classic DR, J45, J200C, Parlor A, or 9 of your own (USER 1-9, loaded from the editor). IR MIX sets how much.</td></tr>
+<tr><td><strong>CHORUS</strong></td><td>4 models (MENU &gt; Chorus &gt; Mod model): <strong>CHORUS</strong>, <strong>DOUBLER</strong> (a second guitar, slightly late, one each side), <strong>VIBRATO</strong> (pitch wobble only), <strong>TREMOLO</strong> (volume pulse). SPEED, DEPTH, MIX.</td></tr>
+<tr><td><strong>DELAY</strong></td><td>7 models: SLAPBACK, ANALOG, TAPE, DIGITAL, MODULATED, ECHO FIVE MOD, REMEMBRANCE. TIME, REPEATS, MIX, DIVISION (1/4, dotted 1/8, 1/8, 1/8 triplet) for tap tempo, STEREO (mono, wide, ping-pong). The repeats always die out: it never runs away, even at REPEATS 95 %.</td></tr>
+<tr><td><strong>REVERB</strong></td><td>5 spaces: <strong>ROOM</strong>, <strong>STAGE</strong>, <strong>HALL</strong>, <strong>AMBIENT</strong> (a big soft cloud, up to 10 s), <strong>SHIMMER</strong> (the cloud with notes climbing above your playing).
+MIX, DECAY, <strong>TONE</strong> (0 % = as voiced; up = brighter and airier, down = darker).
+With SHIMMER, two more settings appear: <strong>INTERVAL</strong> (Octave up, Fifth up, Oct + 5th, Fourth up, Octave down) and <strong>SHIMMER LEVEL</strong> (how much climbs).</td></tr>
+<tr><td><strong>BOOST</strong></td><td>A clean level boost for solos.</td></tr>
 </tbody>
 </table>
-<h3>5. MENU</h3>
-<p>Hold <strong>PARA</strong> to open the MENU (hold again to leave). Turn to choose, click to open or adjust.</p>
-<p>Mode · Output (dry mix, level) · Slots · Body IR · Learn · EQ · Comp · Chorus · Reverb · Drop · Foot switch · Tuner ·
-Boost (ACOUSTIC) / PRE (INT + PRE) · About</p>
-<p>Menu changes are saved automatically about 2 s later (you may hear a short glitch in ACOUSTIC while it saves).
-Foot switch changes are never saved, so they never glitch.</p>
-<h3>6. ACOUSTIC Station</h3>
-<p>Chain: <strong>DROP &gt; EQ &gt; COMP &gt; learned notches &gt; BODY IR &gt; CHORUS &gt; REVERB &gt; BOOST &gt; LEVEL</strong></p>
+<p><strong>Foot switch</strong> (MENU &gt; Foot switch): DROP, one EFFECT (EQ, Comp, Chorus, Reverb, Boost or Delay), A/B between two slots, or TAP TEMPO (the screen shows the BPM).</p>
+<p><strong>Your own body IRs</strong>: in the editor, drop a WAV on a USER slot in <strong>MY IRs</strong> (left). Any sample rate and length, mono or stereo; it is converted and matched in loudness.</p>
+
+<h3 id="electric">7. ELECTRIC STATION</h3>
+<p>The chain: <strong>DROP › GATE › PRE (auto wah, comp or drive) › DRIVE › AMP › EQ › CAB › MOD › DELAY › REVERB › UTILITY</strong></p>
+<p>The EQ can sit before or after the drive, or after the amp (EQ &gt; POSITION), and MOD, DELAY and REVERB can go in any order (ORDER).</p>
 <ul>
-<li><strong>Drop tune:</strong> -1 to -5 st.</li>
-<li><strong>EQ:</strong> low cut, high cut, boom, quack, air, notch, EQ depth, phase.</li>
-<li><strong>COMP:</strong> ZENITH's acoustic compressor (no look-ahead).</li>
-<li><strong>Body IR:</strong> Classic DR, J45, J200C, Parlor A, and USER 1 to 3. IR mix 0 to 100 %.</li>
-<li><strong>Reverb:</strong> Room, Stage, Hall.</li>
-<li><strong>5 slots:</strong> MENU &gt; Slots. Click a slot to load it; <strong>Save to n</strong> asks before it saves.
-  The home screen shows <strong>SLOT n</strong>, with <strong>*</strong> when it has changed.</li>
+<li><strong>Amps</strong>: BLACK 65, BRIT 15, RANCH STAR, EMBER 800, BOLD BELLE 40, SHORELINE 63, and the high-gain heads BLOCK 51, DUAL FORGE and VULCAN 4 (2 channels each): 16 amps, each with the knobs of the real amp, read 0 to 10.</li>
+<li><strong>Drives</strong>: 12 (BOOST, NOVA, COUNTRY DRIVER, DESERT WALL, GREEN ROOM, BRASS RAY, GOLDEN HOUR, OCTAVE STINGER, EMBER ONE, DUAL CROWN, LOW KEY, UNCLE 73).</li>
+<li><strong>Cabinets</strong>: 22 cabinet IRs (CAB &gt; AUTO picks each amp's own, often in its DEEP version), plus 9 USER slots for your own IRs (loaded from the editor).</li>
+<li><strong>MOD</strong> (10), <strong>DELAY</strong> (7), <strong>REVERB</strong> (ROOM, HALL, PLATE, SPRING, AMBIENT, SHIMMER).</li>
+<li><strong>Model memory</strong>: every amp, drive, mod, delay and reverb remembers its own knobs. Switch away and back: they're where you left them.</li>
+<li><strong>QUICK</strong>: Drive, Amp gain, Treble, Mod mix, Delay mix, Reverb mix.</li>
+<li><strong>Foot switch</strong>: one EFFECT, A/B between two slots, DROP, SOUNDS (next sound), TUNER or TAP TEMPO.</li>
 </ul>
-<h3>7. LEARN (ACOUSTIC)</h3>
-<p>Let the pedal fit the EQ and compressor to your guitar:</p>
-<ol>
-<li><strong>MENU &gt; Learn</strong>, click to start.</li>
-<li>Play normally (chords, single notes, soft and loud) for about 35 s: 20 s for the EQ, then 15 s for the COMP.
-   Only playing counts; silence doesn't.</li>
-<li>Turn to read the results. <strong>Click</strong> keeps them, <strong>hold</strong> undoes them.
-   If it heard too little, it shows <strong>PLAY LONGER</strong> and changes nothing.</li>
-</ol>
-<p>LEARN sets: low / high cut, boom, quack, air, up to 5 ringing resonances, and the comp's threshold, ratio, attack,
-release, makeup and boom control. Then save the slot.</p>
-<h3>8. Your own body IRs (IR LOADER)</h3>
-<p>Needs ZENITH GP5 0.3.6 or later, and <strong>Chrome or Edge</strong> (Safari and Firefox can't talk to the pedal).</p>
-<ol>
-<li>Open the <a href="https://stratumaudio.github.io/ir-loader/">IR LOADER</a> and plug the pedal in with USB. Click <strong>Connect</strong>.</li>
-<li>Drop any WAV (any sample rate or length, mono or stereo). It's converted to 48 kHz, 1024 samples, and matched to the
-   built-in bodies' loudness. Check its frequency response.</li>
-<li>Name it (10 characters max), pick <strong>USER 1, 2 or 3</strong>, click <strong>Send</strong>.</li>
-</ol>
-<p>The sound pauses for a moment while the pedal writes, then the new IR fades in. No reboot.
-An empty USER slot plays flat (no body), never silent. Each slot can be deleted from the page.</p>
-<h3>9. Tuner</h3>
-<p>Hold the foot switch 1 s (tap it in INTERFACE). <strong>MENU &gt; Tuner</strong>:</p>
+
+<h3 id="tuner">8. Tuner</h3>
+<p>Hold the foot switch 1 s (tap it in INTERFACE mode). The outputs and USB are muted while it shows. Tap again to leave.
+<strong>MENU &gt; Tuner</strong>: the look (Pedal, LED bars, LED arc, LED combo), colours, A4 = 430 to 450 Hz, and the LED (follows the tuning: green in tune, amber close, red far; or purple).</p>
+
+<h3 id="editor">9. The editor</h3>
 <ul>
-<li><strong>Looks:</strong> Pedal, LED bars, LED arc, LED combo.</li>
-<li><strong>Tints:</strong> Spectrum, Direction, Amber, B/W, B/W inverted.</li>
-<li><strong>A4:</strong> 430 to 450 Hz.</li>
+<li><strong>The chain</strong> (top): every block of your station. Click a block to edit it; click its little light (top right) to turn it on or off.</li>
+<li><strong>The pedal in the middle</strong> is live: its screen is the real one, and you can click and turn it like the real knob.</li>
+<li><strong>MY SOUNDS</strong>, <strong>BACKUP</strong>, <strong>MY IRs</strong> (left).</li>
+<li><strong>MIDI</strong> and <strong>STD10</strong> blocks (at the end of the chain): your MIDI settings, the STD10's switches and its STD10 setup.</li>
+<li>The chain's lights show what you hear: a block switched on or off by the STD10, MIDI or the foot switch lights up or goes dark (not saved). Click it to put it back as saved.</li>
+<li><strong>Sound Share</strong> (top): the STRATUM starter pack and the sounds players share; try them, put them in a slot, share yours (section 5).</li>
+<li><strong>Stompbox / Studio</strong> (top): how the blocks look. <strong>Tips</strong>: tips for beginners, on every block.</li>
+<li><strong>Help</strong> (top): this guide, the FAQ, and <strong>Get help</strong> (copies a short report to paste into a message to us).</li>
 </ul>
-<p>LED: green in tune, amber close, red far (or purple, if you pick it).</p>
-<h3>10. About</h3>
-<p><strong>MENU &gt; About</strong> shows the version, the load of both chips (click to reset the peaks), lost link blocks and credits.</p></div>
-    <div class="fr"><h3>1. Installation</h3>
+
+<h3 id="midi">10. MIDI control: step by step</h3>
+<p><strong>What MIDI does for you:</strong> it lets a separate footswitch box (a <strong>MIDI controller</strong>) turn the pedal's effects on and off, change sounds and move settings with more switches than the GP-5's one.</p>
+
+<h4>What the GP-5 can and can't do (read this first)</h4>
+<ul>
+<li><strong>No MIDI jack.</strong> The GP-5 has no 5-pin MIDI socket. MIDI only arrives by <strong>USB-C</strong> or <strong>Bluetooth</strong>.</li>
+<li><strong>USB: the controller must be the "host".</strong> The GP-5's USB-C port works like a computer's device (a "USB device"): it can't power or run another USB device on its own.
+So a USB controller only works if it has a <strong>USB host mode</strong> (it "drives" the cable and also powers the GP-5's side). Most cheap USB controllers don't, and plugging them in does nothing.</li>
+<li><strong>Bluetooth: the GP-5 waits, it can't search.</strong> The GP-5 appears over Bluetooth as <strong>OpenGP5</strong>, but it can't search for a controller. The other side must connect to it (a WIDI adapter does this by itself). Phones and computers can't be paired from the GP-5's side.</li>
+<li><strong>One USB at a time.</strong> While a USB controller is plugged into the GP-5, the computer and the editor are not. Unplug the controller to use the editor.</li>
+<li><strong>MIDI in, plus the STD10.</strong> The GP-5 receives MIDI. It only sends MIDI to a MIDI Captain STD10 running ZENITH LINK (<a href="#std10">section 11</a>). No MIDI clock.</li>
+<li><strong>What it understands:</strong> PROGRAM CHANGE 1 to 10 loads sounds 1 to 10, and CONTROL CHANGE (CC) messages, one CC number per block or setting (tables below).</li>
+<li><strong>Switches are never saved.</strong> A block turned on or off by MIDI doesn't change your stored sound; loading a sound resets them.</li>
+</ul>
+
+<h4>Tested with</h4>
+<table>
+<thead><tr><th>Controller</th><th>How</th><th>Result</th></tr></thead>
+<tbody>
+<tr><td><strong>Paint Audio MIDI Captain STD10</strong> with <strong>STRATUM AUDIO ZENITH LINK</strong> firmware</td><td>Bluetooth, through a CME WIDI Master (MAIN + SUB plugs on the STD10's MIDI OUT and IN)</td><td>Two-way: names, colours, LEDs, tuner on the STD10. See <a href="#std10">section 11</a>.</td></tr>
+<tr><td><strong>Sonicake Pocket Master</strong></td><td>USB-C, in its <strong>HOST</strong> mode</td><td>Works: sounds and blocks on its switches.</td></tr>
+</tbody>
+</table>
+<p>Other controllers may work if they send standard MIDI and connect as described above, but we haven't tried them. Tell us what you try.</p>
+
+<h4>Setup A: a USB controller in host mode (e.g. Sonicake Pocket Master)</h4>
+<ol>
+<li>On the pedal, open <strong>MENU &gt; MIDI &gt; Setup</strong>. Leave <strong>Channel</strong> on <strong>Omni</strong> (it listens to all channels). Check that <strong>Program chg</strong> is <strong>On</strong>.</li>
+<li>Put the controller in its <strong>USB host mode</strong> (on the Pocket Master: its HOST mode; see its manual). Power the controller (its battery or its own power input).</li>
+<li>Connect the controller's USB-C port to the GP-5's USB-C port with a data cable.</li>
+<li>Press a switch on the controller. On the pedal, <strong>MENU &gt; MIDI &gt; In</strong> shows the last message received (for example <em>CC85=127</em> or <em>PC 2</em>). If it shows something, MIDI is arriving.</li>
+<li>Make the controller's switches do what you want, with <strong>LEARN</strong> (next).</li>
+</ol>
+
+<h4>Setup B: Bluetooth with a WIDI (e.g. for the STD10)</h4>
+<ol>
+<li>On the pedal: <strong>MENU &gt; MIDI &gt; Setup &gt; Bluetooth</strong> = <strong>On</strong> (it is on by default).</li>
+<li>Plug the WIDI into your controller's MIDI port(s). With two plugs (WIDI Master MAIN + SUB): one in MIDI OUT, one in MIDI IN, so MIDI goes both ways.</li>
+<li>Turn the GP-5 on, then the controller. Leave the WIDI on its default <strong>Auto</strong> role: it finds <strong>OpenGP5</strong> and connects by itself (its blue light stops blinking).</li>
+<li>If it doesn't connect: in CME's free <strong>WIDI App</strong> (iOS / Android), set the WIDI's BLE role to <strong>Central</strong> and connect it to <strong>OpenGP5</strong>. Close any other phone app that is connected to the GP-5.</li>
+<li>Check with <strong>MENU &gt; MIDI &gt; In</strong> (it adds <em>BT</em> to messages that came by Bluetooth).</li>
+</ol>
+
+<h4>LEARN: make a switch or knob do something</h4>
+<ol>
+<li><strong>MENU &gt; MIDI &gt; Assign</strong>: the list of everything MIDI can control, each with its CC number.</li>
+<li>Turn to the target (for example <strong>Delay</strong>) and click: the <strong>MIDI LEARN</strong> screen opens.</li>
+<li>Press the switch (or move the knob or pedal) on your controller. The screen says <strong>Learned</strong> and shows its CC. Done.</li>
+<li>Click (or hold) to go back. A CC can only drive one target: learning it again elsewhere moves it (the pedal says <em>Taken from ...</em>).</li>
+<li>You can also turn the knob on the LEARN screen to type a CC number, or <strong>None</strong>.</li>
+</ol>
+<p>Or do the opposite: leave the pedal's numbers as they are and set your controller to send them (tables below). <strong>MENU &gt; MIDI &gt; Defaults</strong> puts every number back.
+In the editor, the <strong>MIDI</strong> block shows and changes all of this too.</p>
+<p><strong>How the messages work:</strong> a switch target (a block) turns ON with a CC value of 64 to 127 and OFF with 0 to 63, so set your controller's switches to "toggle 127 / 0". A setting (mix, output...) follows the CC value from 0 to 127 across its range: perfect for an expression pedal.</p>
+
+<h4>Default CC numbers: ACOUSTIC STATION</h4>
+<table>
+<thead><tr><th>On / off</th><th>CC</th><th>Values</th><th>CC</th></tr></thead>
+<tbody>
+<tr><td>Drop</td><td>80</td><td>Output</td><td>7</td></tr>
+<tr><td>Drive (INT + PRE)</td><td>81</td><td>Drop amount</td><td>20</td></tr>
+<tr><td>Boost</td><td>82</td><td>Drive gain / tone / level</td><td>21 / 22 / 23</td></tr>
+<tr><td>EQ</td><td>83</td><td>Boost level</td><td>24</td></tr>
+<tr><td>Comp</td><td>84</td><td>EQ depth</td><td>25</td></tr>
+<tr><td>Chorus</td><td>85</td><td>Comp</td><td>26</td></tr>
+<tr><td>Reverb</td><td>86</td><td>IR mix / Body IR</td><td>27 / 28</td></tr>
+<tr><td>Delay</td><td>89</td><td>Chorus speed / depth</td><td>29 / 30</td></tr>
+<tr><td>Tuner</td><td>87</td><td>Reverb mix</td><td>31</td></tr>
+<tr><td>Foot switch (as if tapped)</td><td>88</td><td></td><td></td></tr>
+</tbody>
+</table>
+
+<h4>Default CC numbers: ELECTRIC STATION</h4>
+<table>
+<thead><tr><th>On / off</th><th>CC</th><th>Values</th><th>CC</th></tr></thead>
+<tbody>
+<tr><td>Drop</td><td>80</td><td>Output</td><td>7</td></tr>
+<tr><td>Drive</td><td>81</td><td>Drop amount</td><td>20</td></tr>
+<tr><td>Boost</td><td>82</td><td>Mod mix</td><td>30</td></tr>
+<tr><td>EQ</td><td>83</td><td>Reverb mix</td><td>31</td></tr>
+<tr><td>Pre</td><td>84</td><td>Delay mix</td><td>32</td></tr>
+<tr><td>Mod</td><td>85</td><td>Repeats</td><td>33</td></tr>
+<tr><td>Reverb</td><td>86</td><td>Delay time</td><td>34</td></tr>
+<tr><td>Delay</td><td>89</td><td>Reverb decay</td><td>35</td></tr>
+<tr><td>Gate / Amp / Cab</td><td>90 / 91 / 92</td><td></td><td></td></tr>
+<tr><td>Tuner / Foot switch / Tap</td><td>87 / 88 / 93</td><td></td><td></td></tr>
+</tbody>
+</table>
+
+<h4>Nothing happens?</h4>
+<ul>
+<li><strong>MENU &gt; MIDI &gt; In</strong> shows "-": nothing arrives. USB: is the controller in host mode, and is the cable a data cable? Bluetooth: is the WIDI connected (solid light)? Is <strong>Bluetooth</strong> On in MENU &gt; MIDI &gt; Setup?</li>
+<li><strong>In</strong> shows <em>ch?</em>: the message came on another channel than the pedal's. Set <strong>Channel</strong> to <strong>Omni</strong>, or match your controller's channel.</li>
+<li><strong>In</strong> shows the message but nothing changes: that CC isn't assigned. Use LEARN, or check its number in <strong>Assign</strong>.</li>
+<li>A switch turns the block on but never off: set your controller's switch to <strong>toggle</strong> (127 / 0), not "momentary" or "always 127".</li>
+</ul>
+
+<h3 id="std10">11. MIDI Captain STD10 (ZENITH LINK)</h3>
+<p>With a <strong>Paint Audio MIDI Captain STD10</strong> running our free <strong>STRATUM AUDIO ZENITH LINK</strong> firmware, the GP-5 sets up the STD10 by itself: each switch gets a 3-letter name in its colour, its light shows whether the block is on, and the screen shows your sound's name and the tuner.
+This works <strong>only</strong> with the STD10 running ZENITH LINK, connected by Bluetooth through a WIDI.</p>
+<p><strong>STD10 setup</strong> (on the pedal: <strong>MENU &gt; MIDI &gt; STD10 setup</strong>; in the editor: the <strong>STD10</strong> page): the STD10's screen view, night mode, light brightness, how much off switches still glow, the TAP light, the tuner's look and how close counts as in tune, what the encoder does, and the two <strong>expression pedals</strong> (EXP 1 / EXP 2 jacks): Volume, Volume + tuner (heel down opens the tuner), or a setting such as delay or reverb mix, with a heel and toe range. These settings are the same for every sound.</p>
+<p><a class="btn primary" href="zenith-link-std10.html">ZENITH LINK for the STD10: download, install and full guide</a></p>
+
+<h3 id="help">12. Problems and help</h3>
+<ul>
+<li>The <a href="../faq.html">FAQ</a> answers the most common questions.</li>
+<li>In the editor, <strong>Help &gt; Get help</strong> copies a short report (pedal, firmware, browser, last message). Paste it into your message: it saves a lot of back and forth.</li>
+<li>Ask us on <a href="https://www.facebook.com/profile.php?id=61597492404420">Facebook</a>.</li>
+<li>ZENITH GP-5 is free. If it helps your playing, you can <a href="https://ko-fi.com/Q0Q22CFHDK">support it on Ko-fi</a>.</li>
+</ul>
+</div>
+
+<div class="fr">
 <blockquote>
-<p><strong>Faites une sauvegarde d'abord.</strong> L'installation de ZENITH GP5 remplace les préréglages de Valeton.</p>
+<p><strong>Nouveau là-dedans? Commencez ici.</strong> ZENITH GP-5 est un micrologiciel gratuit (le logiciel à l'intérieur de la pédale) de STRATUM AUDIO pour la
+<strong>Valeton GP-5</strong>. Il existe en deux versions, appelées <strong>stations</strong>. Votre pédale en fait tourner une à la fois, et vous pouvez changer quand vous voulez :</p>
+<ul>
+<li><strong>STATION ACOUSTIQUE</strong> (0.3.15) : pour guitare acoustique avec capteur. Accordage abaissé, égaliseur, compresseur, IR de caisse, chorus, délai, réverbération.</li>
+<li><strong>STATION ÉLECTRIQUE</strong> (0.5.4) : un rig complet de guitare électrique. Accordage abaissé, gate, overdrives, amplis, cabinets, modulation, délai, réverbération.</li>
+</ul>
+<p>Tout (installer, mettre à jour, sauvegarder, modifier les sons) se fait dans l'<strong>ÉDITEUR ZENITH GP-5</strong>, gratuit : une page web. Rien à installer sur votre ordinateur.</p>
 </blockquote>
+
+<h3 id="contents-fr">Sommaire</h3>
 <ol>
-<li>Téléchargez <code>GP-5_ZENITH-GP5_0.3.8.bin</code> depuis la page <a href="https://github.com/StratumAudio/stratumaudio.github.io/releases">Releases</a>.</li>
-<li>Branchez la GP-5 à votre ordinateur avec un câble USB.</li>
-<li>Dans <strong>Chrome ou Edge</strong>, ouvrez l'<a href="https://opengp5.github.io/flasher/">outil d'installation web OpenGP5</a> et cliquez sur <strong>Connect</strong>.</li>
-<li>Téléversez le fichier <code>.bin</code> et cliquez sur <strong>Flash</strong>. Ne débranchez pas la pédale avant la fin.</li>
-<li>La pédale redémarre sous ZENITH GP5.</li>
+<li><a href="#need-fr">Ce qu'il vous faut</a></li>
+<li><a href="#install-fr">Installer ou mettre à jour ZENITH GP-5</a></li>
+<li><a href="#controls-fr">Les commandes de la pédale</a></li>
+<li><a href="#modes-fr">Les trois modes</a></li>
+<li><a href="#sounds-fr">Vos sons (10 emplacements)</a></li>
+<li><a href="#acoustic-fr">STATION ACOUSTIQUE</a></li>
+<li><a href="#electric-fr">STATION ÉLECTRIQUE</a></li>
+<li><a href="#tuner-fr">Accordeur</a></li>
+<li><a href="#editor-fr">L'éditeur</a></li>
+<li><a href="#midi-fr">Contrôle MIDI : pas à pas</a></li>
+<li><a href="#std10-fr">MIDI Captain STD10 (ZENITH LINK)</a></li>
+<li><a href="#help-fr">Problèmes et aide</a></li>
 </ol>
-<p><strong>Bloqué à 0 %?</strong> Certaines GP-5 ont un défaut dans le programme de mise à jour DSP de Valeton. Voir le
-<a href="https://github.com/OpenGP5/OpenGP5/blob/main/docs/platform/j7-recovery.md">guide de récupération J7 (OpenGP5)</a>.
-<strong>Revenir à Valeton :</strong> installez la version V1.0.6 de Valeton avec le même outil.</p>
-<h3>2. Les trois modes</h3>
-<p>Choisissez le mode dans <strong>MENU &gt; Mode</strong>. Le témoin lumineux indique le mode actif.</p>
+
+<h3 id="need-fr">1. Ce qu'il vous faut</h3>
+<ul>
+<li>Une <strong>Valeton GP-5</strong>.</li>
+<li>Un <strong>câble USB-C de données</strong>. Beaucoup de câbles bon marché ne font que charger. Si l'éditeur ne trouve jamais votre pédale, essayez d'abord un autre câble.</li>
+<li>Un <strong>ordinateur</strong> (Windows, Mac, Linux ou Chromebook) avec <strong>Google Chrome ou Microsoft Edge</strong>.
+Safari, Firefox, les iPhone, les iPad et les téléphones Android <strong>ne peuvent pas</strong> parler à la pédale.</li>
+<li>Fermez l'<strong>application de Valeton</strong> avant d'ouvrir l'éditeur : un seul programme à la fois peut parler à la pédale.</li>
+</ul>
+
+<h3 id="install-fr">2. Installer ou mettre à jour ZENITH GP-5</h3>
+<ol>
+<li>Ouvrez l'éditeur : <a href="../editor/">stratumaudio.github.io/editor</a> (dans Chrome ou Edge).</li>
+<li>Branchez la GP-5 à l'ordinateur avec le câble USB-C. Allumez-la.</li>
+<li>Cliquez <strong>Connect</strong> (en haut à droite). Le navigateur demande de laisser la page utiliser les <strong>appareils MIDI</strong> : cliquez <strong>Autoriser</strong>.
+L'éditeur parle à la pédale par MIDI; c'est normal.</li>
+<li>Si la pédale a encore le micrologiciel de Valeton, l'éditeur vous le dit : c'est prévu.</li>
+<li><strong>Sauvegardez d'abord</strong> (à gauche, <strong>BACKUP &gt; Back up pedal</strong>) si ZENITH est déjà installé. Vos sons, réglages et IR sont gardés dans un fichier sur votre ordinateur.</li>
+<li>Cliquez <strong>Update firmware</strong> (en haut à droite), choisissez <strong>ELECTRIC</strong> ou <strong>ACOUSTIC</strong>, puis <strong>Install now</strong>.</li>
+<li>Attendez environ <strong>2 minutes</strong>. <strong>Ne débranchez pas la pédale</strong> et ne fermez pas la page avant que l'éditeur dise que c'est fini.
+La pédale redémarre dans ZENITH GP-5.</li>
+</ol>
+<p><strong>Changer de station</strong> (ACOUSTIQUE ↔ ÉLECTRIQUE) : mêmes étapes. Sauvegardez d'abord. Chaque station garde ses propres sons, mais la mémoire de la pédale est petite : après un changement, les sons de l'autre station peuvent avoir disparu. Votre fichier de sauvegarde les contient.</p>
+<p><strong>L'installation s'arrête à la puce audio?</strong> Certaines GP-5 ont un défaut dans l'outil de mise à jour de Valeton lui-même (ce n'est pas causé par ZENITH GP-5). L'éditeur explique quoi faire. Voir aussi le
+<a href="https://github.com/OpenGP5/OpenGP5/blob/main/docs/platform/j7-recovery.md">guide de récupération (OpenGP5)</a>.</p>
+<p><strong>Revenir au micrologiciel de Valeton</strong>, n'importe quand : dans l'éditeur, <strong>Update firmware &gt; A .bin of your own</strong>, avec le fichier du micrologiciel de Valeton (V1.0.6) pris sur le site de Valeton.</p>
+
+<h3 id="controls-fr">3. Les commandes de la pédale</h3>
 <table>
-<thead>
-<tr>
-<th>Mode</th>
-<th>Témoin</th>
-<th>Ce qu'il fait</th>
-</tr>
-</thead>
+<thead><tr><th>Commande</th><th>Ce qu'elle fait</th></tr></thead>
 <tbody>
-<tr>
-<td><strong>INTERFACE</strong></td>
-<td>blanc</td>
-<td>La guitare sans effet va au USB; le retour de l'ordinateur sort aux sorties. Pour les logiciels de guitare sur ordinateur ou tablette.</td>
-</tr>
-<tr>
-<td><strong>INT + PRE</strong></td>
-<td>vert</td>
-<td>La pédale applique d'abord l'accordage abaissé, l'overdrive et le boost, puis envoie ce son au USB; le retour du logiciel sort aux sorties.</td>
-</tr>
-<tr>
-<td><strong>ACOUSTIC</strong></td>
-<td>ambre pâle</td>
-<td>La pédale toute seule : la station acoustique ZENITH (accordage abaissé, égaliseur, compresseur, IR de caisse, chorus, réverbération, boost). Latence d'environ 5,3 ms.</td>
-</tr>
+<tr><td><strong>Bouton PARA : tourner</strong> (ou cliquer) sur l'écran d'accueil</td><td>Ouvre <strong>QUICK</strong> : les 6 réglages les plus utilisés. Tourner = en choisir un, cliquer = l'ajuster, cliquer encore = terminé. Retour à l'accueil tout seul après 4 s.</td></tr>
+<tr><td><strong>Bouton PARA : tenir</strong></td><td>Ouvre le <strong>MENU</strong> (tout). Tourner = choisir, cliquer = ouvrir ou ajuster. Tenir = reculer d'un pas; tenir sur le MENU = accueil.</td></tr>
+<tr><td><strong>Footswitch : appuyer</strong></td><td>Ce que vous choisissez dans <strong>MENU &gt; Foot switch</strong> (accordage abaissé, un effet, A/B entre deux sons, tap tempo...). En mode INTERFACE : l'accordeur.</td></tr>
+<tr><td><strong>Footswitch : tenir 1 s</strong></td><td>L'<strong>accordeur</strong>. Appuyer pour le quitter.</td></tr>
+<tr><td><strong>Bouton VOL</strong></td><td>Volume de sortie.</td></tr>
 </tbody>
 </table>
-<p>Audio USB : 48 kHz, 16 bits, 2 entrées / 2 sorties, sans pilote. La pédale s'affiche sous le nom <strong>OpenGP5</strong>.
-Le <strong>DRY MIX</strong> est désactivé par défaut : quand l'ordinateur joue, vous n'entendez que son retour.</p>
-<h3>3. Commandes</h3>
+<p><strong>Sauvegarde :</strong> les changements du menu sont gardés tout seuls environ 2 secondes plus tard, à un moment calme. Pour garder un son complet, enregistrez-le dans un emplacement (<a href="#sounds-fr">section 5</a>).
+Ce qui est changé au footswitch ou par MIDI n'est jamais sauvegardé : votre son enregistré reste tel quel.</p>
+
+<h3 id="modes-fr">4. Les trois modes</h3>
+<p>Choisissez le mode dans <strong>MENU &gt; Mode</strong>. La couleur de la DEL indique lequel est actif.</p>
 <table>
-<thead>
-<tr>
-<th>Commande</th>
-<th>INTERFACE</th>
-<th>INT + PRE</th>
-<th>ACOUSTIC</th>
-</tr>
-</thead>
+<thead><tr><th>Mode</th><th>DEL</th><th>À quoi il sert</th></tr></thead>
 <tbody>
-<tr>
-<td><strong>Commutateur</strong> touche</td>
-<td>accordeur on / off</td>
-<td>accordage abaissé on / off</td>
-<td>accordage, un effet, ou A/B entre deux mémoires (MENU &gt; Foot switch)</td>
-</tr>
-<tr>
-<td><strong>Commutateur</strong> maintenu 1 s</td>
-<td>—</td>
-<td>accordeur</td>
-<td>accordeur</td>
-</tr>
-<tr>
-<td><strong>PARA</strong> tourner ou cliquer</td>
-<td>QUICK</td>
-<td>QUICK</td>
-<td>QUICK</td>
-</tr>
-<tr>
-<td><strong>PARA</strong> maintenir</td>
-<td>MENU</td>
-<td>MENU</td>
-<td>MENU</td>
-</tr>
-<tr>
-<td>Bouton <strong>Volume</strong></td>
-<td>niveau de sortie (USB inchangé)</td>
-<td>niveau de sortie</td>
-<td>niveau de sortie</td>
-</tr>
+<tr><td><strong>ACOUSTIC</strong> ou <strong>ELECTRIC</strong></td><td>ambre pâle (ACOUSTIC) / bleu électrique (ELECTRIC)</td><td>La pédale seule : la station complète. C'est le mode normal sur scène.</td></tr>
+<tr><td><strong>INT + PRE</strong></td><td>vert</td><td>Une interface audio USB pour un logiciel de guitare à l'ordinateur, avec quelques effets dans la pédale avant (accordage abaissé, boost; ELECTRIC : son DRIVE).</td></tr>
+<tr><td><strong>INTERFACE</strong></td><td>blanc</td><td>Une simple interface audio USB : la guitare sans effet vers l'ordinateur, le son de l'ordinateur aux sorties.</td></tr>
 </tbody>
 </table>
-<p>Quand l'accordage abaissé est actif, le témoin est <strong>bleu pâle</strong>. L'accordeur coupe les sorties et le USB.</p>
-<h3>4. Réglages QUICK</h3>
-<p>Depuis l'écran d'accueil, tournez ou cliquez <strong>PARA</strong> :</p>
+<p>Audio USB : 48 kHz, 2 entrées / 2 sorties, sans pilote. Quand l'accordage abaissé est actif, la DEL est bleu pâle.</p>
+
+<h3 id="sounds-fr">5. Vos sons (10 emplacements)</h3>
 <ul>
-<li><strong>Tournez</strong> pour choisir un réglage, <strong>cliquez</strong> pour l'ajuster, <strong>cliquez</strong> de nouveau pour terminer.</li>
-<li>Retour à l'accueil après 4 s.</li>
-<li>Un effet désactivé affiche <strong>(OFF)</strong> en gris.</li>
+<li><strong>MENU &gt; Slots</strong> : cliquez un emplacement pour le charger. <strong>Save to n</strong> y enregistre le son actuel (il demande d'abord).</li>
+<li>L'écran d'accueil montre le numéro de l'emplacement, avec <strong>*</strong> si vous avez changé quelque chose depuis.</li>
+<li><strong>A/B</strong> : réglez <strong>MENU &gt; Foot switch</strong> sur A/B et choisissez les deux emplacements : chaque appui passe de l'un à l'autre.</li>
+<li>Dans l'éditeur, <strong>MY SOUNDS</strong> (à gauche) enregistre, nomme, copie et échange les emplacements; <strong>Export sound</strong> / <strong>Import sound</strong> partagent un son en fichier.</li>
+<li><strong>Des sons gratuits : ZENITH SOUND SHARE.</strong> Dans l'éditeur, cliquez <strong>Sound Share</strong> (en haut à droite). <strong>Starter packs</strong> contient le pack de départ STRATUM ELECTRIC (10 sons) : cliquez <strong>1. Back up my pedal</strong>, puis <strong>2. Install all 10</strong>. <strong>Browse sounds</strong> contient les sons partagés par les joueurs : <strong>Try it</strong> en joue un sur votre pédale sans l'enregistrer, <strong>Put in a slot</strong> le garde. Pour partager les vôtres, créez un compte gratuit dans <strong>My account</strong> (un pseudo et un courriel privé). Aussi sur le site : <a href="../sounds.html">ZENITH SOUND SHARE</a>.</li>
 </ul>
+
+<h3 id="acoustic-fr">6. STATION ACOUSTIQUE</h3>
+<p>La chaîne : <strong>DROP › EQ › COMP › (notches appris) › BODY IR › CHORUS › DELAY › REVERB › BOOST › OUTPUT</strong></p>
 <table>
-<thead>
-<tr>
-<th>Mode</th>
-<th>Réglages QUICK</th>
-</tr>
-</thead>
+<thead><tr><th>Bloc</th><th>Ce qu'il fait</th></tr></thead>
 <tbody>
-<tr>
-<td>INTERFACE</td>
-<td>Output, Dry mix</td>
-</tr>
-<tr>
-<td>INT + PRE</td>
-<td>Drop (st), Drive, Tone, Drive level (dB), Boost level (dB), Output (dB)</td>
-</tr>
-<tr>
-<td>ACOUSTIC</td>
-<td>EQ depth (%), Comp (dB), IR mix (%), Chorus speed (Hz), Chorus depth, Reverb mix (%)</td>
-</tr>
+<tr><td><strong>DROP</strong></td><td>Joue votre guitare de 1 à 5 demi-tons plus bas, sans réaccorder.</td></tr>
+<tr><td><strong>EQ</strong></td><td>Coupe-bas, coupe-haut, BOOM, QUACK (le nasillard du piézo), AIR, un NOTCH contre le larsen, EQ DEPTH (la quantité de tout ça).</td></tr>
+<tr><td><strong>COMP</strong></td><td>Égalise le jeu doux et fort.</td></tr>
+<tr><td><strong>LEARN</strong></td><td>MENU &gt; Learn. Jouez normalement environ 35 s (accords, notes seules, doux et fort) : la pédale ajuste l'égaliseur et le compresseur à <em>votre</em> guitare et retire jusqu'à 5 résonances. Tournez pour voir les résultats; cliquer les garde, tenir les annule. Enregistrez ensuite l'emplacement.</td></tr>
+<tr><td><strong>BODY IR</strong></td><td>Donne à un capteur piézo le son d'une vraie caisse acoustique : Classic DR, J45, J200C, Parlor A, ou 9 des vôtres (USER 1-9, chargées avec l'éditeur). IR MIX règle la quantité.</td></tr>
+<tr><td><strong>CHORUS</strong></td><td>4 modèles (MENU &gt; Chorus &gt; Mod model) : <strong>CHORUS</strong>, <strong>DOUBLER</strong> (une deuxième guitare, un peu en retard, une de chaque côté), <strong>VIBRATO</strong> (la hauteur seulement), <strong>TREMOLO</strong> (le volume qui pulse). SPEED, DEPTH, MIX.</td></tr>
+<tr><td><strong>DELAY</strong></td><td>7 modèles : SLAPBACK, ANALOG, TAPE, DIGITAL, MODULATED, ECHO FIVE MOD, REMEMBRANCE. TIME, REPEATS, MIX, DIVISION (1/4, 1/8 pointée, 1/8, triolet de 1/8) pour le tap tempo, STEREO (mono, large, ping-pong). Les répétitions finissent toujours par s'éteindre : il ne s'emballe jamais, même à REPEATS 95 %.</td></tr>
+<tr><td><strong>REVERB</strong></td><td>5 espaces : <strong>ROOM</strong>, <strong>STAGE</strong>, <strong>HALL</strong>, <strong>AMBIENT</strong> (un grand nuage doux, jusqu'à 10 s), <strong>SHIMMER</strong> (le nuage avec des notes qui montent au-dessus de votre jeu).
+MIX, DECAY, <strong>TONE</strong> (0 % = la sonorité d'origine; plus haut = plus brillant et aérien, plus bas = plus sombre).
+Avec SHIMMER, deux réglages de plus apparaissent : <strong>INTERVAL</strong> (Octave up, Fifth up, Oct + 5th, Fourth up, Octave down) et <strong>SHIMMER LEVEL</strong> (la quantité qui monte).</td></tr>
+<tr><td><strong>BOOST</strong></td><td>Un boost de volume propre pour les solos.</td></tr>
 </tbody>
 </table>
-<h3>5. MENU</h3>
-<p>Maintenez <strong>PARA</strong> pour ouvrir le MENU (maintenez de nouveau pour sortir). Tournez pour choisir, cliquez pour ouvrir ou ajuster.</p>
-<p>Mode · Output (dry mix, niveau) · Slots · Body IR · Learn · EQ · Comp · Chorus · Reverb · Drop · Foot switch · Tuner ·
-Boost (ACOUSTIC) / PRE (INT + PRE) · About</p>
-<p>Les changements du MENU sont sauvegardés automatiquement environ 2 s plus tard (un court accroc peut s'entendre en
-ACOUSTIC pendant la sauvegarde). Les changements faits au commutateur ne sont jamais sauvegardés : aucun accroc.</p>
-<h3>6. Station ACOUSTIC</h3>
-<p>Chaîne : <strong>DROP &gt; EQ &gt; COMP &gt; encoches apprises &gt; BODY IR &gt; CHORUS &gt; REVERB &gt; BOOST &gt; LEVEL</strong></p>
+<p><strong>Footswitch</strong> (MENU &gt; Foot switch) : DROP, un EFFET (EQ, Comp, Chorus, Reverb, Boost ou Delay), A/B entre deux emplacements, ou TAP TEMPO (l'écran montre les BPM).</p>
+<p><strong>Vos propres IR de caisse</strong> : dans l'éditeur, déposez un WAV sur un emplacement USER de <strong>MY IRs</strong> (à gauche). Toute fréquence et toute longueur, mono ou stéréo; il est converti et ajusté en volume.</p>
+
+<h3 id="electric-fr">7. STATION ÉLECTRIQUE</h3>
+<p>La chaîne : <strong>DROP › GATE › PRE (auto wah, comp ou overdrive) › DRIVE › AMP › EQ › CAB › MOD › DELAY › REVERB › UTILITY</strong></p>
+<p>L'égaliseur peut aller avant ou après l'overdrive, ou après l'ampli (EQ &gt; POSITION), et MOD, DELAY et REVERB peuvent être dans n'importe quel ordre (ORDER).</p>
 <ul>
-<li><strong>Accordage abaissé :</strong> de -1 à -5 demi-tons.</li>
-<li><strong>EQ :</strong> coupe-bas, coupe-haut, boom, quack, air, encoche, profondeur d'EQ, phase.</li>
-<li><strong>COMP :</strong> le compresseur acoustique de ZENITH (sans anticipation).</li>
-<li><strong>IR de caisse :</strong> Classic DR, J45, J200C, Parlor A, et USER 1 à 3. Mélange d'IR de 0 à 100 %.</li>
-<li><strong>Réverbération :</strong> Room, Stage, Hall.</li>
-<li><strong>5 mémoires :</strong> MENU &gt; Slots. Cliquez une mémoire pour la charger; <strong>Save to n</strong> demande avant de sauvegarder.
-  L'accueil affiche <strong>SLOT n</strong>, avec <strong>*</strong> si elle a été modifiée.</li>
+<li><strong>Amplis</strong> : BLACK 65, BRIT 15, RANCH STAR, EMBER 800, BOLD BELLE 40, SHORELINE 63, et les têtes high-gain BLOCK 51, DUAL FORGE et VULCAN 4 (2 canaux chacune) : 16 amplis, chacun avec les boutons du vrai, lus de 0 à 10.</li>
+<li><strong>Overdrives</strong> : 12 (BOOST, NOVA, COUNTRY DRIVER, DESERT WALL, GREEN ROOM, BRASS RAY, GOLDEN HOUR, OCTAVE STINGER, EMBER ONE, DUAL CROWN, LOW KEY, UNCLE 73).</li>
+<li><strong>Cabinets</strong> : 22 IR de cabinet (CAB &gt; AUTO choisit celui de chaque ampli, souvent en version DEEP), plus 9 emplacements USER pour vos IR (chargées avec l'éditeur).</li>
+<li><strong>MOD</strong> (10), <strong>DELAY</strong> (7), <strong>REVERB</strong> (ROOM, HALL, PLATE, SPRING, AMBIENT, SHIMMER).</li>
+<li><strong>Mémoire des modèles</strong> : chaque ampli, overdrive, mod, délai et réverbération garde ses propres boutons. Changez et revenez : ils sont là où vous les aviez laissés.</li>
+<li><strong>QUICK</strong> : Drive, Amp gain, Treble, Mod mix, Delay mix, Reverb mix.</li>
+<li><strong>Footswitch</strong> : un EFFET, A/B entre deux emplacements, DROP, SOUNDS (son suivant), TUNER ou TAP TEMPO.</li>
 </ul>
-<h3>7. LEARN (ACOUSTIC)</h3>
-<p>Laissez la pédale ajuster l'égaliseur et le compresseur à votre guitare :</p>
-<ol>
-<li><strong>MENU &gt; Learn</strong>, cliquez pour commencer.</li>
-<li>Jouez normalement (accords, notes seules, doux et fort) pendant environ 35 s : 20 s pour l'EQ, puis 15 s pour le COMP.
-   Seul le jeu compte, pas les silences.</li>
-<li>Tournez pour lire les résultats. <strong>Cliquez</strong> pour les garder, <strong>maintenez</strong> pour les annuler.
-   Si elle n'a pas assez entendu, elle affiche <strong>PLAY LONGER</strong> et ne change rien.</li>
-</ol>
-<p>LEARN règle : coupe-bas / coupe-haut, boom, quack, air, jusqu'à 5 résonances, et le seuil, le ratio, l'attaque,
-le relâchement, le gain de compensation et le contrôle du boom du compresseur. Sauvegardez ensuite la mémoire.</p>
-<h3>8. Vos propres IR de caisse (IR LOADER)</h3>
-<p>Requiert ZENITH GP5 0.3.6 ou plus récent, et <strong>Chrome ou Edge</strong> (Safari et Firefox ne peuvent pas communiquer avec la pédale).</p>
-<ol>
-<li>Ouvrez l'<a href="https://stratumaudio.github.io/ir-loader/">IR LOADER</a> et branchez la pédale en USB. Cliquez sur <strong>Connect</strong>.</li>
-<li>Déposez n'importe quel WAV (toute fréquence ou longueur, mono ou stéréo). Il est converti à 48 kHz, 1024 échantillons,
-   et ajusté au volume des caisses intégrées. Vérifiez sa réponse en fréquence.</li>
-<li>Nommez-le (10 caractères max.), choisissez <strong>USER 1, 2 ou 3</strong>, cliquez sur <strong>Send</strong>.</li>
-</ol>
-<p>Le son s'arrête un instant pendant l'écriture, puis la nouvelle IR entre en fondu. Sans redémarrage.
-Une mémoire USER vide joue à plat (sans caisse), jamais en silence. Chaque mémoire peut être effacée depuis la page.</p>
-<h3>9. Accordeur</h3>
-<p>Maintenez le commutateur 1 s (touchez-le en INTERFACE). <strong>MENU &gt; Tuner</strong> :</p>
+
+<h3 id="tuner-fr">8. Accordeur</h3>
+<p>Tenez le footswitch 1 s (appuyez en mode INTERFACE). Les sorties et l'USB sont coupés pendant qu'il est affiché. Appuyez encore pour le quitter.
+<strong>MENU &gt; Tuner</strong> : l'apparence (Pedal, LED bars, LED arc, LED combo), les couleurs, A4 = 430 à 450 Hz, et la DEL (suit l'accordage : vert juste, ambre proche, rouge loin; ou mauve).</p>
+
+<h3 id="editor-fr">9. L'éditeur</h3>
 <ul>
-<li><strong>Styles :</strong> Pedal, LED bars, LED arc, LED combo.</li>
-<li><strong>Teintes :</strong> Spectrum, Direction, Amber, B/W, B/W inverted.</li>
-<li><strong>La4 :</strong> de 430 à 450 Hz.</li>
+<li><strong>La chaîne</strong> (en haut) : chaque bloc de votre station. Cliquez un bloc pour le modifier; cliquez sa petite lumière (en haut à droite) pour l'allumer ou l'éteindre.</li>
+<li><strong>La pédale au centre</strong> est en direct : son écran est le vrai, et vous pouvez la cliquer et la tourner comme le vrai bouton.</li>
+<li><strong>MY SOUNDS</strong>, <strong>BACKUP</strong>, <strong>MY IRs</strong> (à gauche).</li>
+<li>Les blocs <strong>MIDI</strong> et <strong>STD10</strong> (au bout de la chaîne) : vos réglages MIDI, les commutateurs du STD10 et son STD10 setup.</li>
+<li>Les témoins de la chaîne montrent ce que vous entendez : un bloc allumé ou éteint par le STD10, le MIDI ou le commutateur s'allume ou s'éteint (non enregistré). Cliquez-le pour le remettre tel qu'enregistré.</li>
+<li><strong>Sound Share</strong> (en haut) : le pack de départ STRATUM et les sons partagés par les joueurs; essayez-les, mettez-les dans un emplacement, partagez les vôtres (section 5).</li>
+<li><strong>Stompbox / Studio</strong> (en haut) : l'apparence des blocs. <strong>Tips</strong> : des conseils pour débuter, sur chaque bloc.</li>
+<li><strong>Help</strong> (en haut) : ce guide, la FAQ et <strong>Get help</strong> (copie un court rapport à coller dans un message pour nous).</li>
 </ul>
-<p>Témoin : vert juste, ambre proche, rouge loin (ou mauve, si vous le choisissez).</p>
-<h3>10. À propos</h3>
-<p><strong>MENU &gt; About</strong> affiche la version, la charge des deux puces (cliquez pour remettre les crêtes à zéro), les blocs de
-liaison perdus et les crédits.</p></div>
+
+<h3 id="midi-fr">10. Contrôle MIDI : pas à pas</h3>
+<p><strong>À quoi sert le MIDI :</strong> un pédalier séparé (un <strong>contrôleur MIDI</strong>) peut allumer et éteindre les effets de la pédale, changer de son et bouger des réglages, avec plus de switches que l'unique footswitch de la GP-5.</p>
+
+<h4>Ce que la GP-5 peut et ne peut pas faire (à lire d'abord)</h4>
+<ul>
+<li><strong>Pas de prise MIDI.</strong> La GP-5 n'a pas de prise MIDI 5 broches. Le MIDI arrive seulement par <strong>USB-C</strong> ou par <strong>Bluetooth</strong>.</li>
+<li><strong>USB : le contrôleur doit être « l'hôte ».</strong> Le port USB-C de la GP-5 fonctionne comme un appareil branché à un ordinateur (un « périphérique USB ») : il ne peut pas alimenter ni faire fonctionner un autre appareil USB lui-même.
+Un contrôleur USB ne marche donc que s'il a un <strong>mode hôte USB</strong> (c'est lui qui « mène » le câble et alimente le côté de la GP-5). La plupart des contrôleurs USB bon marché ne l'ont pas : les brancher ne fait rien.</li>
+<li><strong>Bluetooth : la GP-5 attend, elle ne cherche pas.</strong> La GP-5 apparaît en Bluetooth sous le nom <strong>OpenGP5</strong>, mais elle ne peut pas chercher un contrôleur. C'est l'autre côté qui doit s'y connecter (un adaptateur WIDI le fait tout seul). On ne peut pas jumeler un téléphone ou un ordinateur à partir de la GP-5.</li>
+<li><strong>Un seul USB à la fois.</strong> Quand un contrôleur USB est branché à la GP-5, l'ordinateur et l'éditeur ne le sont pas. Débranchez le contrôleur pour utiliser l'éditeur.</li>
+<li><strong>MIDI en entrée, plus le STD10.</strong> La GP-5 reçoit le MIDI. Elle n'envoie du MIDI qu'à un MIDI Captain STD10 avec ZENITH LINK (<a href="#std10-fr">section 11</a>). Pas d'horloge MIDI.</li>
+<li><strong>Ce qu'elle comprend :</strong> PROGRAM CHANGE 1 à 10 charge les sons 1 à 10, et les messages CONTROL CHANGE (CC), un numéro de CC par bloc ou par réglage (tableaux plus bas).</li>
+<li><strong>Les switches ne sont jamais sauvegardés.</strong> Un bloc allumé ou éteint par MIDI ne change pas votre son enregistré; charger un son les remet à zéro.</li>
+</ul>
+
+<h4>Testé avec</h4>
+<table>
+<thead><tr><th>Contrôleur</th><th>Comment</th><th>Résultat</th></tr></thead>
+<tbody>
+<tr><td><strong>Paint Audio MIDI Captain STD10</strong> avec le micrologiciel <strong>STRATUM AUDIO ZENITH LINK</strong></td><td>Bluetooth, par un CME WIDI Master (fiches MAIN + SUB sur le MIDI OUT et le MIDI IN du STD10)</td><td>Dans les deux sens : noms, couleurs, DEL, accordeur sur le STD10. Voir la <a href="#std10-fr">section 11</a>.</td></tr>
+<tr><td><strong>Sonicake Pocket Master</strong></td><td>USB-C, en mode <strong>HOST</strong></td><td>Fonctionne : sons et blocs sur ses switches.</td></tr>
+</tbody>
+</table>
+<p>D'autres contrôleurs peuvent fonctionner s'ils envoient du MIDI standard et se branchent comme décrit plus haut, mais nous ne les avons pas essayés. Dites-nous ce que vous essayez.</p>
+
+<h4>Montage A : un contrôleur USB en mode hôte (p. ex. Sonicake Pocket Master)</h4>
+<ol>
+<li>Sur la pédale, ouvrez <strong>MENU &gt; MIDI &gt; Setup</strong>. Laissez <strong>Channel</strong> sur <strong>Omni</strong> (elle écoute tous les canaux). Vérifiez que <strong>Program chg</strong> est sur <strong>On</strong>.</li>
+<li>Mettez le contrôleur en <strong>mode hôte USB</strong> (sur le Pocket Master : son mode HOST; voir son manuel). Alimentez le contrôleur (sa pile ou sa propre entrée d'alimentation).</li>
+<li>Reliez le port USB-C du contrôleur au port USB-C de la GP-5 avec un câble de données.</li>
+<li>Appuyez sur un switch du contrôleur. Sur la pédale, <strong>MENU &gt; MIDI &gt; In</strong> montre le dernier message reçu (par exemple <em>CC85=127</em> ou <em>PC 2</em>). S'il montre quelque chose, le MIDI arrive.</li>
+<li>Faites faire aux switches du contrôleur ce que vous voulez, avec <strong>LEARN</strong> (plus bas).</li>
+</ol>
+
+<h4>Montage B : Bluetooth avec un WIDI (p. ex. pour le STD10)</h4>
+<ol>
+<li>Sur la pédale : <strong>MENU &gt; MIDI &gt; Setup &gt; Bluetooth</strong> = <strong>On</strong> (c'est déjà le cas par défaut).</li>
+<li>Branchez le WIDI dans la ou les prises MIDI de votre contrôleur. Avec deux fiches (WIDI Master MAIN + SUB) : une dans le MIDI OUT, une dans le MIDI IN, pour que le MIDI passe dans les deux sens.</li>
+<li>Allumez la GP-5, puis le contrôleur. Laissez le WIDI dans son rôle <strong>Auto</strong> d'origine : il trouve <strong>OpenGP5</strong> et s'y connecte tout seul (sa lumière bleue arrête de clignoter).</li>
+<li>S'il ne se connecte pas : dans l'<strong>application WIDI</strong> gratuite de CME (iOS / Android), mettez le rôle BLE du WIDI sur <strong>Central</strong> et connectez-le à <strong>OpenGP5</strong>. Fermez toute autre application de téléphone connectée à la GP-5.</li>
+<li>Vérifiez avec <strong>MENU &gt; MIDI &gt; In</strong> (il ajoute <em>BT</em> aux messages arrivés par Bluetooth).</li>
+</ol>
+
+<h4>LEARN : faire faire quelque chose à un switch ou à un bouton</h4>
+<ol>
+<li><strong>MENU &gt; MIDI &gt; Assign</strong> : la liste de tout ce que le MIDI peut contrôler, chacun avec son numéro de CC.</li>
+<li>Tournez jusqu'à la cible (par exemple <strong>Delay</strong>) et cliquez : l'écran <strong>MIDI LEARN</strong> s'ouvre.</li>
+<li>Appuyez sur le switch (ou bougez le bouton ou la pédale) de votre contrôleur. L'écran dit <strong>Learned</strong> et montre son CC. C'est fait.</li>
+<li>Cliquez (ou tenez) pour revenir. Un CC ne peut piloter qu'une cible : l'apprendre ailleurs le déplace (la pédale dit <em>Taken from ...</em>).</li>
+<li>Vous pouvez aussi tourner le bouton à l'écran LEARN pour choisir un numéro de CC, ou <strong>None</strong>.</li>
+</ol>
+<p>Ou faites l'inverse : gardez les numéros de la pédale et réglez votre contrôleur pour les envoyer (tableaux plus bas). <strong>MENU &gt; MIDI &gt; Defaults</strong> remet tous les numéros d'origine.
+Dans l'éditeur, le bloc <strong>MIDI</strong> montre et change tout ça aussi.</p>
+<p><strong>Comment marchent les messages :</strong> une cible de type switch (un bloc) s'allume avec une valeur de CC de 64 à 127 et s'éteint avec 0 à 63 : réglez donc les switches de votre contrôleur en « bascule 127 / 0 ». Un réglage (mix, volume...) suit la valeur du CC de 0 à 127 sur toute sa plage : parfait pour une pédale d'expression.</p>
+
+<h4>Numéros de CC d'origine : STATION ACOUSTIQUE</h4>
+<table>
+<thead><tr><th>Marche / arrêt</th><th>CC</th><th>Valeurs</th><th>CC</th></tr></thead>
+<tbody>
+<tr><td>Drop</td><td>80</td><td>Output</td><td>7</td></tr>
+<tr><td>Drive (INT + PRE)</td><td>81</td><td>Drop amount</td><td>20</td></tr>
+<tr><td>Boost</td><td>82</td><td>Drive gain / tone / level</td><td>21 / 22 / 23</td></tr>
+<tr><td>EQ</td><td>83</td><td>Boost level</td><td>24</td></tr>
+<tr><td>Comp</td><td>84</td><td>EQ depth</td><td>25</td></tr>
+<tr><td>Chorus</td><td>85</td><td>Comp</td><td>26</td></tr>
+<tr><td>Reverb</td><td>86</td><td>IR mix / Body IR</td><td>27 / 28</td></tr>
+<tr><td>Delay</td><td>89</td><td>Chorus speed / depth</td><td>29 / 30</td></tr>
+<tr><td>Tuner</td><td>87</td><td>Reverb mix</td><td>31</td></tr>
+<tr><td>Footswitch (comme un appui)</td><td>88</td><td></td><td></td></tr>
+</tbody>
+</table>
+
+<h4>Numéros de CC d'origine : STATION ÉLECTRIQUE</h4>
+<table>
+<thead><tr><th>Marche / arrêt</th><th>CC</th><th>Valeurs</th><th>CC</th></tr></thead>
+<tbody>
+<tr><td>Drop</td><td>80</td><td>Output</td><td>7</td></tr>
+<tr><td>Drive</td><td>81</td><td>Drop amount</td><td>20</td></tr>
+<tr><td>Boost</td><td>82</td><td>Mod mix</td><td>30</td></tr>
+<tr><td>EQ</td><td>83</td><td>Reverb mix</td><td>31</td></tr>
+<tr><td>Pre</td><td>84</td><td>Delay mix</td><td>32</td></tr>
+<tr><td>Mod</td><td>85</td><td>Repeats</td><td>33</td></tr>
+<tr><td>Reverb</td><td>86</td><td>Delay time</td><td>34</td></tr>
+<tr><td>Delay</td><td>89</td><td>Reverb decay</td><td>35</td></tr>
+<tr><td>Gate / Amp / Cab</td><td>90 / 91 / 92</td><td></td><td></td></tr>
+<tr><td>Tuner / Footswitch / Tap</td><td>87 / 88 / 93</td><td></td><td></td></tr>
+</tbody>
+</table>
+
+<h4>Rien ne se passe?</h4>
+<ul>
+<li><strong>MENU &gt; MIDI &gt; In</strong> montre « - » : rien n'arrive. USB : le contrôleur est-il en mode hôte, et le câble est-il un câble de données? Bluetooth : le WIDI est-il connecté (lumière fixe)? <strong>Bluetooth</strong> est-il sur On dans MENU &gt; MIDI &gt; Setup?</li>
+<li><strong>In</strong> montre <em>ch?</em> : le message est arrivé sur un autre canal que celui de la pédale. Mettez <strong>Channel</strong> sur <strong>Omni</strong>, ou sur le canal de votre contrôleur.</li>
+<li><strong>In</strong> montre le message mais rien ne change : ce CC n'est assigné à rien. Utilisez LEARN, ou vérifiez son numéro dans <strong>Assign</strong>.</li>
+<li>Un switch allume le bloc mais ne l'éteint jamais : réglez le switch de votre contrôleur en <strong>bascule</strong> (127 / 0), pas en « momentané » ni « toujours 127 ».</li>
+</ul>
+
+<h3 id="std10-fr">11. MIDI Captain STD10 (ZENITH LINK)</h3>
+<p>Avec un <strong>Paint Audio MIDI Captain STD10</strong> doté de notre micrologiciel gratuit <strong>STRATUM AUDIO ZENITH LINK</strong>, la GP-5 configure le STD10 toute seule : chaque switch reçoit un nom de 3 lettres dans sa couleur, sa lumière montre si le bloc est allumé, et l'écran montre le nom de votre son et l'accordeur.
+Ça fonctionne <strong>seulement</strong> avec le STD10 doté de ZENITH LINK, relié en Bluetooth par un WIDI.</p>
+<p><strong>STD10 setup</strong> (sur la pédale : <strong>MENU &gt; MIDI &gt; STD10 setup</strong>; dans l'éditeur : la page <strong>STD10</strong>) : la vue de l'écran du STD10, le mode nuit, la luminosité, la lueur des commutateurs éteints, la lumière TAP, l'apparence de l'accordeur et sa marge « juste », ce que fait l'encodeur, et les deux <strong>pédales d'expression</strong> (prises EXP 1 / EXP 2) : Volume, Volume + accordeur (talon en bas : l'accordeur s'ouvre), ou un réglage comme le mix du délai ou de la réverbe, avec une plage talon / pointe. Ces réglages sont les mêmes pour tous les sons.</p>
+<p><a class="btn primary" href="zenith-link-std10.html">ZENITH LINK pour le STD10 : téléchargement, installation et guide complet</a></p>
+
+<h3 id="help-fr">12. Problèmes et aide</h3>
+<ul>
+<li>La <a href="../faq.html">FAQ</a> répond aux questions les plus courantes.</li>
+<li>Dans l'éditeur, <strong>Help &gt; Get help</strong> copie un court rapport (pédale, micrologiciel, navigateur, dernier message). Collez-le dans votre message : ça évite beaucoup d'allers-retours.</li>
+<li>Écrivez-nous sur <a href="https://www.facebook.com/profile.php?id=61597492404420">Facebook</a>.</li>
+<li>ZENITH GP-5 est gratuit. S'il vous aide à jouer, vous pouvez <a href="https://ko-fi.com/Q0Q22CFHDK">le soutenir sur Ko-fi</a>.</li>
+</ul>
+</div>
+
     <hr class="rule"><div class="muted small"><p>Design &amp; development / Conception et développement : Michel Villeneuve, STRATUM AUDIO, 2026.
 Built on / Basé sur <a href="https://github.com/OpenGP5/OpenGP5">OpenGP5</a> (MIT) · Frost pitch shifter (MIT).
 Independent firmware, not made or supported by Valeton. / Micrologiciel indépendant, ni fabriqué ni pris en charge par Valeton.</p></div>
@@ -389,8 +560,9 @@ Independent firmware, not made or supported by Valeton. / Micrologiciel indépen
   <div class="wrap">
     <img src="../assets/img/stratum-mark.svg" alt="" width="32" height="26">
     <span class="sig">STRATUM AUDIO • Make room for the music</span>
-    <nav aria-label="Footer"><a href="../index.html"><span class="en">Home</span><span class="fr">Accueil</span></a><a href="../zenith-gp5.html"><span class="en">ZENITH GP5</span><span class="fr">ZENITH GP5</span></a><a href="../zenith-32.html"><span class="en">ZENITH 32</span><span class="fr">ZENITH 32</span></a><a href="../zenith-macos.html"><span class="en">ZENITH macOS</span><span class="fr">ZENITH macOS</span></a><a href="../faq.html"><span class="en">FAQ</span><span class="fr">FAQ</span></a><a href="../about.html"><span class="en">About</span><span class="fr">À propos</span></a></nav>
+    <nav aria-label="Footer"><a href="../index.html"><span class="en">Home</span><span class="fr">Accueil</span></a><a href="../zenith-gp5.html"><span class="en">ZENITH GP5</span><span class="fr">ZENITH GP5</span></a><a href="../sounds.html"><span class="en">Sound Share</span><span class="fr">Sound Share</span></a><a href="../zenith-32.html"><span class="en">ZENITH 32</span><span class="fr">ZENITH 32</span></a><a href="../zenith-macos.html"><span class="en">ZENITH macOS</span><span class="fr">ZENITH macOS</span></a><a href="../faq.html"><span class="en">FAQ</span><span class="fr">FAQ</span></a><a href="../about.html"><span class="en">About</span><span class="fr">À propos</span></a><a href="../privacy.html"><span class="en">Privacy</span><span class="fr">Confidentialité</span></a></nav>
     <div class="social"><a href="https://www.facebook.com/profile.php?id=61597492404420" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.7 4.53-4.7 1.31 0 2.69.24 2.69.24v2.97h-1.52c-1.49 0-1.96.93-1.96 1.89v2.26h3.33l-.53 3.49h-2.8V24C19.61 23.1 24 18.1 24 12.07z"/></svg></a><a href="https://github.com/StratumAudio" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57L9 21.07c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.08-.74.09-.73.09-.73 1.2.09 1.83 1.24 1.83 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.8 5.62-5.48 5.92.42.36.81 1.1.81 2.22l-.01 3.29c0 .31.2.69.82.57A12 12 0 0 0 12 .3"/></svg></a></div>
+    <div class="kofi-btn"><script type='text/javascript' src='https://storage.ko-fi.com/cdn/widget/Widget_2.js'></script><script type='text/javascript'>kofiwidget2.init('Support me on Ko-fi', '#72a4f2', 'Q0Q22CFHDK');kofiwidget2.draw();</script><script>if(!window.kofiwidget2)document.write('<a class="kofi-fallback" href="https://ko-fi.com/Q0Q22CFHDK" target="_blank" rel="noopener">Support me on Ko-fi</a>')</script></div>
     <span class="muted">© 2026 STRATUM AUDIO</span>
   </div>
 </footer>
