@@ -37,13 +37,13 @@
   <div class="wrap">
     <p class="label">ZENITH GP-5 · <span class="en">User guide</span><span class="fr">Guide d'utilisation</span></p>
     <h1 class="en">ZENITH GP-5 user guide</h1><h1 class="fr">Guide d'utilisation de ZENITH GP-5</h1>
-    <p class="en lead">ACOUSTIC STATION 0.3.15 · ELECTRIC STATION 0.5.4 · ZENITH GP-5 EDITOR 1.6.4</p><p class="fr lead">STATION ACOUSTIQUE 0.3.15 · STATION ÉLECTRIQUE 0.5.4 · ÉDITEUR ZENITH GP-5 1.6.4</p>
+    <p class="en lead">ACOUSTIC STATION 0.3.16 · ELECTRIC STATION 0.5.5 · ZENITH GP-5 EDITOR 1.6.5</p><p class="fr lead">STATION ACOUSTIQUE 0.3.16 · STATION ÉLECTRIQUE 0.5.5 · ÉDITEUR ZENITH GP-5 1.6.5</p>
     <div class="btns noprint">
       <a class="btn primary" href="../editor/"><span class="en">Open the editor</span><span class="fr">Ouvrir l'éditeur</span></a>
       <a class="btn en" href="#midi">MIDI setup</a><a class="btn fr" href="#midi-fr">Configurer le MIDI</a>
       <a class="btn" href="zenith-link-std10.html"><span class="en">STD10 / ZENITH LINK</span><span class="fr">STD10 / ZENITH LINK</span></a>
       <a class="btn" href="../sounds.html">Sound Share</a>
-      <a class="btn en" href="ZENITH-GP5_User_Guide_1.6.4_EN.pdf" download>PDF (to print)</a><a class="btn fr" href="ZENITH-GP5_User_Guide_1.6.4_FR.pdf" download>PDF (à imprimer)</a>
+      <a class="btn en" href="ZENITH-GP5_User_Guide_1.6.5_EN.pdf" download>PDF (to print)</a><a class="btn fr" href="ZENITH-GP5_User_Guide_1.6.5_FR.pdf" download>PDF (à imprimer)</a>
       <a class="btn kofi-btn-link" href="https://ko-fi.com/Q0Q22CFHDK" target="_blank" rel="noopener"><span class="en">Support us on Ko-fi</span><span class="fr">Nous soutenir sur Ko-fi</span></a>
     </div>
   </div>
@@ -55,8 +55,8 @@
 <p><strong>New to this? Start here.</strong> ZENITH GP-5 is free firmware (the software inside the pedal) by STRATUM AUDIO for the
 <strong>Valeton GP-5</strong>. It comes in two versions, called <strong>stations</strong>. Your pedal runs one at a time, and you can switch whenever you like:</p>
 <ul>
-<li><strong>ACOUSTIC STATION</strong> (0.3.15): for acoustic guitar with a pickup. Drop tune, EQ, compressor, body IRs, chorus, delay, reverb.</li>
-<li><strong>ELECTRIC STATION</strong> (0.5.4): a full electric guitar rig. Drop tune, gate, drives, amps, cabinets, modulation, delay, reverb.</li>
+<li><strong>ACOUSTIC STATION</strong> (0.3.16): for acoustic guitar with a pickup. Drop tune, EQ, compressor, body IRs, chorus, delay, reverb.</li>
+<li><strong>ELECTRIC STATION</strong> (0.5.5): a full electric guitar rig. Drop tune, gate, drives, amps, cabinets, modulation, delay, reverb.</li>
 </ul>
 <p>Everything (installing, updating, backing up, editing sounds) is done in the free <strong>ZENITH GP-5 EDITOR</strong>, a web page. Nothing needs to be installed on your computer.</p>
 </blockquote>
@@ -159,7 +159,7 @@ With SHIMMER, two more settings appear: <strong>INTERVAL</strong> (Octave up, Fi
 <p><strong>Your own body IRs</strong>: in the editor, drop a WAV on a USER slot in <strong>MY IRs</strong> (left). Any sample rate and length, mono or stereo; it is converted and matched in loudness.</p>
 
 <h3 id="electric">7. ELECTRIC STATION</h3>
-<p>The chain: <strong>DROP › GATE › PRE (auto wah, comp or drive) › DRIVE › AMP › EQ › CAB › MOD › DELAY › REVERB › UTILITY</strong></p>
+<p>The chain: <strong>DROP › GATE › PRE (auto wah, comp or drive) › DRIVE › AMP › EQ › CAB › MOD › DELAY › REVERB › UTILITY › BOOST › OUTPUT</strong></p>
 <p>The EQ can sit before or after the drive, or after the amp (EQ &gt; POSITION), and MOD, DELAY and REVERB can go in any order (ORDER).</p>
 <ul>
 <li><strong>Amps</strong>: BLACK 65, BRIT 15, RANCH STAR, EMBER 800, BOLD BELLE 40, SHORELINE 63, and the high-gain heads BLOCK 51, DUAL FORGE and VULCAN 4 (2 channels each): 16 amps, each with the knobs of the real amp, read 0 to 10.</li>
@@ -168,7 +168,8 @@ With SHIMMER, two more settings appear: <strong>INTERVAL</strong> (Octave up, Fi
 <li><strong>MOD</strong> (10), <strong>DELAY</strong> (7), <strong>REVERB</strong> (ROOM, HALL, PLATE, SPRING, AMBIENT, SHIMMER).</li>
 <li><strong>Model memory</strong>: every amp, drive, mod, delay and reverb remembers its own knobs. Switch away and back: they're where you left them.</li>
 <li><strong>QUICK</strong>: Drive, Amp gain, Treble, Mod mix, Delay mix, Reverb mix.</li>
-<li><strong>Foot switch</strong>: one EFFECT, A/B between two slots, DROP, SOUNDS (next sound), TUNER or TAP TEMPO.</li>
+<li><strong>Foot switch</strong>: one EFFECT (any block, CAB, or BOOST for solos), A/B between two slots, DROP, SOUNDS (next sound), TUNER or TAP TEMPO.</li>
+<li><strong>BOOST</strong> (MENU &gt; Boost): a clean boost for solos at the very end, 0 to +12 dB, the same for every sound. Turn it on with the foot switch (EFFECT = Boost), MIDI or the STD10; those don't save, so a new sound starts from MENU &gt; Boost's setting.</li>
 </ul>
 
 <h3 id="tuner">8. Tuner</h3>
@@ -287,7 +288,7 @@ In the editor, the <strong>MIDI</strong> block shows and changes all of this too
 <h3 id="std10">11. MIDI Captain STD10 (ZENITH LINK)</h3>
 <p>With a <strong>Paint Audio MIDI Captain STD10</strong> running our free <strong>STRATUM AUDIO ZENITH LINK</strong> firmware, the GP-5 sets up the STD10 by itself: each switch gets a 3-letter name in its colour, its light shows whether the block is on, and the screen shows your sound's name and the tuner.
 This works <strong>only</strong> with the STD10 running ZENITH LINK, connected by Bluetooth through a WIDI.</p>
-<p><strong>STD10 setup</strong> (on the pedal: <strong>MENU &gt; MIDI &gt; STD10 setup</strong>; in the editor: the <strong>STD10</strong> page): the STD10's screen view, night mode, light brightness, how much off switches still glow, the TAP light, the tuner's look and how close counts as in tune, what the encoder does, and the two <strong>expression pedals</strong> (EXP 1 / EXP 2 jacks): Volume, Volume + tuner (heel down opens the tuner), or a setting such as delay or reverb mix, with a heel and toe range. These settings are the same for every sound.</p>
+<p><strong>STD10 setup</strong> (on the pedal: <strong>MENU &gt; MIDI &gt; STD10 setup</strong>; in the editor: the <strong>STD10</strong> page): the STD10's screen view, night mode, light brightness, how much off switches still glow, the TAP light, the tuner's look and how close counts as in tune, what the encoder does, and the two <strong>expression pedals</strong> (EXP 1 / EXP 2 jacks): Volume, Volume + tuner (heel down opens the tuner), or a setting such as delay or reverb mix, with a heel and toe range. <strong>Volume</strong> (where the volume pedal sits): <strong>End</strong> (heel down = silence right away, tails cut), <strong>Before delay</strong> (the delay and reverb tails ring on: best for swells) or <strong>Start</strong> (like your guitar's volume knob; in ELECTRIC it also cleans up the drive and amp). These settings are the same for every sound.</p>
 <p><a class="btn primary" href="zenith-link-std10.html">ZENITH LINK for the STD10: download, install and full guide</a></p>
 
 <h3 id="help">12. Problems and help</h3>
@@ -304,8 +305,8 @@ This works <strong>only</strong> with the STD10 running ZENITH LINK, connected b
 <p><strong>Nouveau là-dedans? Commencez ici.</strong> ZENITH GP-5 est un micrologiciel gratuit (le logiciel à l'intérieur de la pédale) de STRATUM AUDIO pour la
 <strong>Valeton GP-5</strong>. Il existe en deux versions, appelées <strong>stations</strong>. Votre pédale en fait tourner une à la fois, et vous pouvez changer quand vous voulez :</p>
 <ul>
-<li><strong>STATION ACOUSTIQUE</strong> (0.3.15) : pour guitare acoustique avec capteur. Accordage abaissé, égaliseur, compresseur, IR de caisse, chorus, délai, réverbération.</li>
-<li><strong>STATION ÉLECTRIQUE</strong> (0.5.4) : un rig complet de guitare électrique. Accordage abaissé, gate, overdrives, amplis, cabinets, modulation, délai, réverbération.</li>
+<li><strong>STATION ACOUSTIQUE</strong> (0.3.16) : pour guitare acoustique avec capteur. Accordage abaissé, égaliseur, compresseur, IR de caisse, chorus, délai, réverbération.</li>
+<li><strong>STATION ÉLECTRIQUE</strong> (0.5.5) : un rig complet de guitare électrique. Accordage abaissé, gate, overdrives, amplis, cabinets, modulation, délai, réverbération.</li>
 </ul>
 <p>Tout (installer, mettre à jour, sauvegarder, modifier les sons) se fait dans l'<strong>ÉDITEUR ZENITH GP-5</strong>, gratuit : une page web. Rien à installer sur votre ordinateur.</p>
 </blockquote>
@@ -409,7 +410,7 @@ Avec SHIMMER, deux réglages de plus apparaissent : <strong>INTERVAL</strong> (O
 <p><strong>Vos propres IR de caisse</strong> : dans l'éditeur, déposez un WAV sur un emplacement USER de <strong>MY IRs</strong> (à gauche). Toute fréquence et toute longueur, mono ou stéréo; il est converti et ajusté en volume.</p>
 
 <h3 id="electric-fr">7. STATION ÉLECTRIQUE</h3>
-<p>La chaîne : <strong>DROP › GATE › PRE (auto wah, comp ou overdrive) › DRIVE › AMP › EQ › CAB › MOD › DELAY › REVERB › UTILITY</strong></p>
+<p>La chaîne : <strong>DROP › GATE › PRE (auto wah, comp ou overdrive) › DRIVE › AMP › EQ › CAB › MOD › DELAY › REVERB › UTILITY › BOOST › OUTPUT</strong></p>
 <p>L'égaliseur peut aller avant ou après l'overdrive, ou après l'ampli (EQ &gt; POSITION), et MOD, DELAY et REVERB peuvent être dans n'importe quel ordre (ORDER).</p>
 <ul>
 <li><strong>Amplis</strong> : BLACK 65, BRIT 15, RANCH STAR, EMBER 800, BOLD BELLE 40, SHORELINE 63, et les têtes high-gain BLOCK 51, DUAL FORGE et VULCAN 4 (2 canaux chacune) : 16 amplis, chacun avec les boutons du vrai, lus de 0 à 10.</li>
@@ -418,7 +419,8 @@ Avec SHIMMER, deux réglages de plus apparaissent : <strong>INTERVAL</strong> (O
 <li><strong>MOD</strong> (10), <strong>DELAY</strong> (7), <strong>REVERB</strong> (ROOM, HALL, PLATE, SPRING, AMBIENT, SHIMMER).</li>
 <li><strong>Mémoire des modèles</strong> : chaque ampli, overdrive, mod, délai et réverbération garde ses propres boutons. Changez et revenez : ils sont là où vous les aviez laissés.</li>
 <li><strong>QUICK</strong> : Drive, Amp gain, Treble, Mod mix, Delay mix, Reverb mix.</li>
-<li><strong>Footswitch</strong> : un EFFET, A/B entre deux emplacements, DROP, SOUNDS (son suivant), TUNER ou TAP TEMPO.</li>
+<li><strong>Footswitch</strong> : un EFFET (n'importe quel bloc, CAB, ou BOOST pour les solos), A/B entre deux emplacements, DROP, SOUNDS (son suivant), TUNER ou TAP TEMPO.</li>
+<li><strong>BOOST</strong> (MENU &gt; Boost) : un boost propre pour les solos, tout à la fin, de 0 à +12 dB, le même pour tous les sons. Allumez-le avec le footswitch (EFFECT = Boost), le MIDI ou le STD10; ces commandes ne sauvegardent pas : un nouveau son repart du réglage de MENU &gt; Boost.</li>
 </ul>
 
 <h3 id="tuner-fr">8. Accordeur</h3>
@@ -537,7 +539,7 @@ Dans l'éditeur, le bloc <strong>MIDI</strong> montre et change tout ça aussi.<
 <h3 id="std10-fr">11. MIDI Captain STD10 (ZENITH LINK)</h3>
 <p>Avec un <strong>Paint Audio MIDI Captain STD10</strong> doté de notre micrologiciel gratuit <strong>STRATUM AUDIO ZENITH LINK</strong>, la GP-5 configure le STD10 toute seule : chaque switch reçoit un nom de 3 lettres dans sa couleur, sa lumière montre si le bloc est allumé, et l'écran montre le nom de votre son et l'accordeur.
 Ça fonctionne <strong>seulement</strong> avec le STD10 doté de ZENITH LINK, relié en Bluetooth par un WIDI.</p>
-<p><strong>STD10 setup</strong> (sur la pédale : <strong>MENU &gt; MIDI &gt; STD10 setup</strong>; dans l'éditeur : la page <strong>STD10</strong>) : la vue de l'écran du STD10, le mode nuit, la luminosité, la lueur des commutateurs éteints, la lumière TAP, l'apparence de l'accordeur et sa marge « juste », ce que fait l'encodeur, et les deux <strong>pédales d'expression</strong> (prises EXP 1 / EXP 2) : Volume, Volume + accordeur (talon en bas : l'accordeur s'ouvre), ou un réglage comme le mix du délai ou de la réverbe, avec une plage talon / pointe. Ces réglages sont les mêmes pour tous les sons.</p>
+<p><strong>STD10 setup</strong> (sur la pédale : <strong>MENU &gt; MIDI &gt; STD10 setup</strong>; dans l'éditeur : la page <strong>STD10</strong>) : la vue de l'écran du STD10, le mode nuit, la luminosité, la lueur des commutateurs éteints, la lumière TAP, l'apparence de l'accordeur et sa marge « juste », ce que fait l'encodeur, et les deux <strong>pédales d'expression</strong> (prises EXP 1 / EXP 2) : Volume, Volume + accordeur (talon en bas : l'accordeur s'ouvre), ou un réglage comme le mix du délai ou de la réverbe, avec une plage talon / pointe. <strong>Volume</strong> (où agit la pédale de volume) : <strong>End</strong> (talon en bas = silence tout de suite, les queues coupées), <strong>Before delay</strong> (les queues du délai et de la réverbe continuent : idéal pour les swells) ou <strong>Start</strong> (comme le volume de votre guitare; en ÉLECTRIQUE, il nettoie aussi l'overdrive et l'ampli). Ces réglages sont les mêmes pour tous les sons.</p>
 <p><a class="btn primary" href="zenith-link-std10.html">ZENITH LINK pour le STD10 : téléchargement, installation et guide complet</a></p>
 
 <h3 id="help-fr">12. Problèmes et aide</h3>
@@ -567,5 +569,6 @@ Independent firmware, not made or supported by Valeton. / Micrologiciel indépen
   </div>
 </footer>
 <script src="../assets/js/site.js?v=2.0"></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "7467427a4c23415fbdc54f8541df9780"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
