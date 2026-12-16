@@ -1,0 +1,11 @@
+{
+  "about": "ZENITH GP-5: the newest versions. Read by the ZENITH GP-5 Editor (1.6.6 and later) to tell users about updates.",
+  "editor": "1.6.6",
+  "url": "https://stratumaudio.github.io/editor/",
+  "download": "https://stratumaudio.github.io/editor/ZENITH-GP5_Editor_1.6.6.html",
+  "editor_notes": ["Tells you when a newer firmware or editor is out"],
+  "firmware": {
+    "zenith-gp5-electric": { "version": "0.5.5", "notes": ["PRE > BRASS RAY plays again", "BOOST LEVEL works, and a solo BOOST at the end of the chain", "The STD10 volume pedal: at the end, before the delay and reverb, or at the start"] },
+    "zenith-gp5": { "version": "0.3.16", "notes": ["BOOST LEVEL works", "The STD10 volume pedal: at the end, before the delay and reverb, or at the start"] }
+  }
+}

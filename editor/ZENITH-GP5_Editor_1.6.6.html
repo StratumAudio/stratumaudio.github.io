@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>ZENITH GP-5 EDITOR 1.6.5</title>
+<title>ZENITH GP-5 EDITOR 1.6.6</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='30 128 298 224'%3E%3Cg fill='%23EDB45F'%3E%3Cpolygon points='38,135 320,135 288,178 70,178'/%3E%3Cpolygon points='70,190 288,190 320,233 102,233'/%3E%3Cpolygon points='102,245 320,245 288,288 70,288'/%3E%3Cpolygon points='70,300 288,300 320,345 38,345'/%3E%3C/g%3E%3C/svg%3E">
 <!-- STRATUM AUDIO. Built by editor/build_editor.py from editor/src/editor.html: the logo, OpenGP5's web flasher core
      (MIT, OpenGP5/OpenGP5 docs/flasher/gp5flash.js) and the two ZENITH GP-5 firmwares are put in. -->
@@ -229,6 +229,7 @@
   /* 1.6.3: help that comes to you (assist), GE-7 sliders, TAP, the chain's on / off */
   .assist { margin:20px 32px 0; padding:18px 22px; border-radius:16px; background:var(--panel2); border:1px solid var(--acc); display:flex; gap:16px; align-items:flex-start; }
   .assist.warn { border-color:#e0a030; background:#1d1810; } .assist.big { padding:26px 28px; }
+  .assist.news { border-color:#e0a030; } .assist.news ul { margin:6px 0 4px; padding-left:20px; }   /* 1.6.6 */
   .assist .ai { flex:0 0 34px; height:34px; border-radius:50%; background:var(--acc); color:var(--on); font-weight:800; font-size:18px; display:flex; align-items:center; justify-content:center; }
   .assist.warn .ai { background:#e0a030; color:#1a1206; }
   .assist .ab { flex:1; color:#c3c9d5; line-height:1.55; font-size:14px; } .assist .ab b { color:#fff; } .assist h4 { margin:2px 0 8px; font-size:17px; color:#fff; }
@@ -291,6 +292,7 @@
   </span>
 </header>
 <section class="assist" id="assist" hidden></section>
+<section class="assist news" id="news" hidden></section>   <!-- 1.6.6: newer firmware / editor -->
 <section class="tips" id="tips">
   <div class="th"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" style="fill:none;stroke:var(--acc);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M12 3a6 6 0 0 0-3.5 10.9V17h7v-3.1A6 6 0 0 0 12 3zM9.5 20h5"/></svg>
     <b>New here? Everything happens on this page.</b><span class="grow"></span><button class="small" id="tipshide">Hide tips</button></div>
@@ -414,7 +416,7 @@
 </div>
 <script>
 "use strict";
-const EDITOR_VERSION = "1.6.5";
+const EDITOR_VERSION = "1.6.6";
 /* ============================================================ OpenGP5's flasher core (MIT): window.GP5F */
 /* OpenGP5 web flasher core, docs/flasher/gp5flash.js (MIT License, Copyright (c) 2026 the OpenGP5 contributors). */
 const GP5F = (() => {
@@ -2743,6 +2745,68 @@ function assistShow(kind) {
   });
   if (kind === "share") store("zgp5.shared", "1");
 }
+/* ============================================================ 1.6.6 (Mike): new versions. On connecting, a pedal older than the
+ * firmware built into this editor gets a bar (what's new, Update now, Later). The website's versions.json (a public file; nothing
+ * about the user is sent) tells an old editor file that a newer editor, or a newer firmware than its own, is out. Offline: skipped. */
+const VERSIONS_URL = "https://stratumaudio.github.io/versions.json";
+const verGT = (a, b) => !!a && !!b && !verGE(b, a);
+const NEWS = {
+  [EL_ID]: [["0.5.5", ["PRE > BRASS RAY plays again (it was silent)", "BOOST LEVEL works, and a solo BOOST at the end of the chain (foot switch, MIDI, STD10)",
+                       "The STD10 volume pedal: at the end, before the delay and reverb (tails ring), or at the start"]],
+            ["0.5.4", ["MIDI (USB or Bluetooth) and the MIDI Captain STD10 with ZENITH LINK, with 2 expression pedals"]],
+            ["0.5.3", ["3 high-gain amp heads, the PRE block, the GE-7 EQ, tap tempo"]]],
+  [AC_ID]: [["0.3.16", ["BOOST LEVEL works (the boost was stuck at +6 dB)", "The STD10 volume pedal: at the end, before the delay and reverb (tails ring), or at the start",
+                        "The STD10's full setup (lights, tuner, expression pedals) in the editor"]],
+            ["0.3.15", ["The MIDI Captain STD10 with ZENITH LINK, AMBIENT and SHIMMER reverbs, chorus models"]],
+            ["0.3.14", ["The delay with tap tempo, MIDI CCs for every effect"]]] };
+let online = null;
+async function checkOnline() {
+  try {
+    const c = new AbortController(), t = setTimeout(() => c.abort(), 6000);
+    const r = await fetch(VERSIONS_URL + "?t=" + Date.now(), { cache: "no-store", signal: c.signal }); clearTimeout(t);
+    if (r.ok) { const j = await r.json(); if (j && typeof j.editor === "string") online = j; }
+  } catch (e) { /* offline, or the website unreachable: nothing to say */ }
+  newsShow();
+}
+function newsShow() {
+  const el = $("#news"), later = k => stored("zgp5.later." + k) === "1";
+  const lines = [], btns = []; let key = "", title = "";
+  const fw = connected && fwVersion ? FIRMWARES.findIndex(f => f.id === fwId) : -1;
+  const web = online && online.firmware && online.firmware[fwId];
+  const station = fwId === EL_ID ? "ELECTRIC STATION" : "ACOUSTIC STATION";
+  if (fw >= 0 && verGT(FIRMWARES[fw].version, fwVersion) && !later(fwId + "." + FIRMWARES[fw].version)) {
+    const v = FIRMWARES[fw].version; key = fwId + "." + v;
+    title = `A newer ${station} is ready to install: ${v} (your pedal has ${fwVersion})`;
+    for (const [nv, l] of NEWS[fwId] || []) if (verGT(nv, fwVersion) && verGE(v, nv)) lines.push(...l);
+    lines.splice(4);
+    btns.push('<button class="small primary" data-n="update">Update now</button>');
+    lines.push("Your sounds and settings are kept. To be extra safe, click <b>Back up first</b> in the update window. It takes about two minutes; don't unplug the pedal.");
+  } else if (fw >= 0 && web && verGT(web.version, fwVersion) && verGT(web.version, FIRMWARES[fw].version) && !later(fwId + "." + web.version)) {
+    key = fwId + "." + web.version;
+    title = `A newer ${station} is out: ${web.version} (your pedal has ${fwVersion})`;
+    for (const l of (web.notes || []).slice(0, 4)) lines.push(esc(l));
+    lines.push(`It comes with the newer ZENITH GP-5 Editor${online.editor ? " " + esc(online.editor) : ""}: open it on the website, then click Update firmware there.`);
+    btns.push(`<a href="${esc(online.url || "https://stratumaudio.github.io/editor/")}" target="_blank" rel="noopener"><button class="small primary" tabindex="-1">Open the newest editor</button></a>`);
+  } else if (online && verGT(online.editor, EDITOR_VERSION) && !later("editor." + online.editor)) {
+    key = "editor." + online.editor;
+    title = `A newer ZENITH GP-5 Editor is out: ${online.editor} (this one is ${EDITOR_VERSION})`;
+    for (const l of (online.editor_notes || []).slice(0, 4)) lines.push(esc(l));
+    lines.push("Open it on the website (always the newest), or download the file to use offline.");
+    btns.push(`<a href="${esc(online.url || "https://stratumaudio.github.io/editor/")}" target="_blank" rel="noopener"><button class="small primary" tabindex="-1">Open the newest editor</button></a>`);
+    if (online.download) btns.push(`<a href="${esc(online.download)}" download><button class="small" tabindex="-1">Download it</button></a>`);
+  }
+  if (!key) { el.hidden = true; el.innerHTML = ""; el.dataset.k = ""; return; }
+  if (el.dataset.k === key && !el.hidden) return;
+  btns.push('<button class="small" data-n="later">Later</button>');
+  el.dataset.k = key; el.hidden = false;
+  el.innerHTML = `<div class="ai">!</div><div class="ab"><h4>${esc(title)}</h4><ul>${lines.map(l => `<li>${l}</li>`).join("")}</ul><div class="abtn">${btns.join("")}</div></div>`;
+  el.querySelectorAll("[data-n]").forEach(b => b.onclick = () => {
+    if (b.dataset.n === "later") { store("zgp5.later." + key, "1"); newsShow(); return; }
+    el.hidden = true; $("#update").click();
+    const btn = document.querySelector(`[data-fw="${fw}"]`); if (btn) btn.click();
+  });
+}
+checkOnline();
 const ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
 if (!navigator.requestMIDIAccess || ios) assistShow("browser");
 $("#helpbtn").onclick = async () => {
@@ -2767,7 +2831,7 @@ let pollTimer = null, loadT = 0, xT = 0;
 function disconnect(text) {
   connected = false; hasMirror = false; hasScreen = false; zxRun++; mirrorRun++; clearInterval(pollTimer);
   if (midiIn) midiIn.removeEventListener("midimessage", onMessage);
-  midiIn = midiOut = null; status(false, text || "Not connected");
+  midiIn = midiOut = null; status(false, text || "Not connected"); newsShow();
   ["#report", "#slotsave", "#slotname", "#slotcopy", "#slotswap", "#compare", "#backup", "#restore", "#slotexp", "#slotimp"].forEach(s => $(s).disabled = true);
   $("#scrmsg").hidden = false; $("#scrmsg").textContent = text || "Connect the pedal: its screen shows here.";
 }
@@ -2812,6 +2876,7 @@ async function connect() {
     if (["nopedal", "silent", "stock", "other", "midi"].includes(assistKind)) assistShow("");
     const n = +(stored("zgp5.conns") || 0) + 1; store("zgp5.conns", String(n));          /* once, after a good install and some use */
     if (stored("zgp5.installed") && n >= 3 && !stored("zgp5.shared") && !assistKind) assistShow("share");
+    newsShow();                                    /* 1.6.6: a newer firmware for this pedal? */
   } catch (e) {
     lastProblem = e.message; status(false, e.message);
     const k = e.kind || (/SecurityError|NotAllowedError/.test(e.name) ? "midi" : /no Web MIDI/.test(e.message) ? "browser" : "");
