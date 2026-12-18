@@ -11,7 +11,8 @@
   const actions = () => [{ act: "file", label: T("Download file", "Télécharger"), main: 1 }];
   function draw() {
     $("#zgrid").innerHTML = st.list.map(s => Z.card(s, { actions: actions() })).join("");
-    $("#zpack").innerHTML = st.pack.map(s => Z.card(s, { actions: actions() })).join("");
+    $("#zpack").innerHTML = st.pack.filter(s => s.product === "gp5-electric").map(s => Z.card(s, { actions: actions() })).join("");
+    const zb = $("#zpackb"); if (zb) zb.innerHTML = st.pack.filter(s => s.product === "gp5-bass").map(s => Z.card(s, { actions: actions() })).join("");
     $("#zmore").hidden = !st.more;
   }
   async function load(page) {
@@ -26,8 +27,10 @@
   }
   async function loadPack() {                     /* the starter pack's sounds, shown with the same cards */
     try {
-      const p = await (await fetch("downloads/STRATUM_ELECTRIC_Starter_Pack.json")).json();
-      st.pack = p.sounds.map(s => Object.assign({ id: "pack:" + s.slot, product: p.product, nick: p.by, staff: true }, s)); draw();
+      for (const f of ["STRATUM_ELECTRIC_Starter_Pack.json", "STRATUM_BASS_Starter_Pack.json"]) {   /* BASS 0.2.2: a second pack */
+        const p = await (await fetch("downloads/" + f)).json();
+        st.pack = st.pack.concat(p.sounds.map(s => Object.assign({ id: "pack:" + p.product + ":" + s.slot, product: p.product, nick: p.by, staff: true }, s))); draw();
+      }
     } catch (e) { /* the zip link stays */ }
   }
   document.addEventListener("click", async e => {

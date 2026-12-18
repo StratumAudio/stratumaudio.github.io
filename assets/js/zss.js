@@ -31,6 +31,19 @@
         { n: "MOD", on: "Mod/Mod", m: "Mod/Mod model", t: pick(["Water Chorus", "Black Sine", "Harmonic Vibe", "Amber Phase", "Jet Flanger", "Bend Vibrato", "Lamplight Vibe", "Swamp Vibe", "Doubler", "Micro Pitch"]) },
         { n: "DELAY", on: "Delay/Delay", m: "Delay/Delay model", t: pick(["Slapback", "Analog", "Tape", "Digital", "Modulated", "Echo Five Mod", "Remembrance"]) },
         { n: "REVERB", on: "Reverb/Reverb", m: "Reverb/Reverb model", t: pick(["Room", "Hall", "Plate", "Spring", "Ambient", "Shimmer"]) }] },
+    "gp5-bass": { label: "ZENITH GP-5 BASS", short: "BASS", fw: "zenith-gp5-bass",   /* BASS STATION 0.2.2: shared like the others */
+      user: vals => { const v = vals["Cab/Cab IR"]; return (v >= 13 && v <= 15) || (v >= 25 && v <= 30); },
+      blocks: [
+        { n: "GATE", on: "Gate/Gate" },
+        { n: "COMP", on: "Comp/Comp", m: "Comp/Comp model", t: pick(["Keel 87", "Anchor"]) },
+        { n: "PRE", on: "Wah/Wah", m: "Wah/Pre model", t: pick(["Auto Wah", "Low Twin", "Sub Current", "Synth", "Tide", "Spectral Tide", "Slow Bloom", "Fretless"]) },
+        { n: "DRIVE", on: "Drive/Drive", m: "Drive/Drive model", t: pick(["Boost", "Brine", "Faultline", "Panda", "Buff Fuzz", "Bass Clown", "Octave Stinger"]) },
+        { n: "AMP", on: "Amp/Amp", m: "Amp/Amp model", t: pick(["Port 300", "Gold Compact", "Pure Array", "Obsidian 900", "Copper 700", "Hinge 15", "Monolith 70", "Boardwalk DI", "Blackcurrent DI"]) },
+        { n: "EQ", on: "EQ/EQ", m: "Main/Options", t: v => (v & 1) ? "GE-7" : "3 Band" },
+        { n: "CAB", on: "Cab/Cab" },
+        { n: "MOD", on: "Mod/Mod", m: "Mod/Mod model", t: pick(["Chorus", "Phaser", "Flanger"]) },
+        { n: "DELAY", on: "Delay/Delay", m: "Delay/Delay model", t: pick(["Slapback", "Analog", "Digital"]) },
+        { n: "REVERB", on: "Reverb/Reverb", m: "Reverb/Reverb model", t: pick(["Room", "Plate", "Spring"]) }] },
     "gp5-acoustic": { label: "ZENITH GP-5 ACOUSTIC", short: "ACOUSTIC", fw: "zenith-gp5",
       user: vals => (vals["Body/Body"] | 0) >= 4,
       blocks: [

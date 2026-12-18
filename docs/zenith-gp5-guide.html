@@ -15,7 +15,7 @@
 <link rel="icon" type="image/svg+xml" href="../assets/img/stratum-mark.svg">
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
 <link rel="preload" href="../assets/fonts/DejaVuSans-Bold.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/css/stratum.css?v=2.2">
+<link rel="stylesheet" href="../assets/css/stratum.css?v=2.3">
 <script>try{var l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('stratum-lang');if(l==='fr')document.documentElement.setAttribute('data-lang','fr')}catch(e){}</script>
 </head>
 <body>
@@ -200,7 +200,7 @@ So a USB controller only works if it has a <strong>USB host mode</strong> (it "d
 <li><strong>Bluetooth: the GP-5 waits, it can't search.</strong> The GP-5 appears over Bluetooth as <strong>OpenGP5</strong>, but it can't search for a controller. The other side must connect to it (a WIDI adapter does this by itself). Phones and computers can't be paired from the GP-5's side.</li>
 <li><strong>One USB at a time.</strong> While a USB controller is plugged into the GP-5, the computer and the editor are not. Unplug the controller to use the editor.</li>
 <li><strong>MIDI in, plus the STD10.</strong> The GP-5 receives MIDI. It only sends MIDI to a MIDI Captain STD10 running ZENITH LINK (<a href="#std10">section 11</a>). No MIDI clock.</li>
-<li><strong>What it understands:</strong> PROGRAM CHANGE 1 to 10 loads sounds 1 to 10, and CONTROL CHANGE (CC) messages, one CC number per block or setting (tables below).</li>
+<li><strong>What it understands:</strong> PROGRAM CHANGE 1 to 10 loads sounds 1 to 10 (some apps count from 0: there, send 0 to 9), and CONTROL CHANGE (CC) messages, one CC number per block or setting (tables below).</li>
 <li><strong>Switches are never saved.</strong> A block turned on or off by MIDI doesn't change your stored sound; loading a sound resets them.</li>
 </ul>
 
@@ -452,7 +452,7 @@ Un contrôleur USB ne marche donc que s'il a un <strong>mode hôte USB</strong> 
 <li><strong>Bluetooth : la GP-5 attend, elle ne cherche pas.</strong> La GP-5 apparaît en Bluetooth sous le nom <strong>OpenGP5</strong>, mais elle ne peut pas chercher un contrôleur. C'est l'autre côté qui doit s'y connecter (un adaptateur WIDI le fait tout seul). On ne peut pas jumeler un téléphone ou un ordinateur à partir de la GP-5.</li>
 <li><strong>Un seul USB à la fois.</strong> Quand un contrôleur USB est branché à la GP-5, l'ordinateur et l'éditeur ne le sont pas. Débranchez le contrôleur pour utiliser l'éditeur.</li>
 <li><strong>MIDI en entrée, plus le STD10.</strong> La GP-5 reçoit le MIDI. Elle n'envoie du MIDI qu'à un MIDI Captain STD10 avec ZENITH LINK (<a href="#std10-fr">section 11</a>). Pas d'horloge MIDI.</li>
-<li><strong>Ce qu'elle comprend :</strong> PROGRAM CHANGE 1 à 10 charge les sons 1 à 10, et les messages CONTROL CHANGE (CC), un numéro de CC par bloc ou par réglage (tableaux plus bas).</li>
+<li><strong>Ce qu'elle comprend :</strong> PROGRAM CHANGE 1 à 10 charge les sons 1 à 10 (certaines applications comptent à partir de 0 : envoyez alors 0 à 9), et les messages CONTROL CHANGE (CC), un numéro de CC par bloc ou par réglage (tableaux plus bas).</li>
 <li><strong>Les switches ne sont jamais sauvegardés.</strong> Un bloc allumé ou éteint par MIDI ne change pas votre son enregistré; charger un son les remet à zéro.</li>
 </ul>
 
