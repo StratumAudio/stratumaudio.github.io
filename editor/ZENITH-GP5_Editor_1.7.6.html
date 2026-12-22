@@ -3248,7 +3248,6 @@ function newsShow() {
   el.querySelectorAll("[data-n]").forEach(b => b.onclick = () => {
     if (b.dataset.n === "later") { store("zgp5.later." + key, "1"); newsShow(); return; }
     el.hidden = true; $("#update").click();
-<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "7467427a4c23415fbdc54f8541df9780"}'></script><!-- End Cloudflare Web Analytics -->
     const btn = document.querySelector(`[data-fw="${fw}"]`); if (btn) btn.click();
   });
 }
@@ -3370,5 +3369,6 @@ $("#look").onchange = e => {
 $("#connect").onclick = connect;
 drawIRs(); drawCurve();
 </script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "7467427a4c23415fbdc54f8541df9780"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
