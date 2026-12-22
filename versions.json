@@ -4,6 +4,7 @@
   "url": "https://stratumaudio.github.io/editor/",
   "download": "https://stratumaudio.github.io/editor/ZENITH-GP5_Editor_1.7.6.html",
   "editor_notes": [
+    "Firmware installs work on GP-5s that stopped with error code 01 (going back to Valeton's firmware too)",
     "ZENITH GP-5 BASS STATION, the third firmware",
     "BASS sounds on ZENITH SOUND SHARE and the STRATUM BASS Starter Pack"
   ],
