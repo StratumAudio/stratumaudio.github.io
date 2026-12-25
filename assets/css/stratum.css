@@ -286,6 +286,19 @@ table.ctl{width:100%;border-collapse:collapse;font-size:14px}
 .card .art.promo img{object-fit:cover}
 .shot.promo{max-width:520px;justify-self:center}
 p.models{font-weight:700;letter-spacing:.06em;font-size:14px;color:var(--text);line-height:1.9}
+/* "Inspired by" (GP-5 ELECTRIC): one card per category, its header in ZENITH's category colour */
+.insp{columns:2;column-gap:18px;margin-top:28px}
+.insp-card{break-inside:avoid;margin:0 0 18px;display:inline-block;width:100%;box-sizing:border-box;background:var(--raised);border:1px solid var(--line);border-top:3px solid var(--cat);border-radius:var(--r);padding:22px 24px 10px;
+  background-image:linear-gradient(180deg,color-mix(in srgb,var(--cat) 10%,transparent),transparent 120px)}
+.insp-h{color:var(--cat);font-size:15px;letter-spacing:.16em;text-transform:uppercase;margin:0 0 6px;display:flex;align-items:center;gap:10px}
+.insp-h::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--cat);box-shadow:0 0 10px var(--cat)}
+.insp-note{color:var(--text);font-size:14px;margin:4px 0 6px;font-style:italic}
+.insp dl{margin:0}
+.insp dt{font-weight:700;letter-spacing:.06em;font-size:13.5px;color:var(--text);margin-top:12px}
+.insp dd{margin:2px 0 12px;color:var(--muted);font-size:14.5px;line-height:1.5;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.insp dd:last-child{border-bottom:0}
+.insp-legal{color:var(--muted);font-size:12.5px;margin-top:22px}
+@media (max-width:760px){.insp{columns:1}}
 @media (max-width:760px){.stations{grid-template-columns:1fr}}
 .ticks + p{margin-top:24px}
 @media (max-width:440px){.brand img{height:20px}.site-head .wrap{gap:12px}}
